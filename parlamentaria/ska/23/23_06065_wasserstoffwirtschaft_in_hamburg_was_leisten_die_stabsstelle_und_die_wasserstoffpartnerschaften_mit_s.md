@@ -19,7 +19,7 @@ zitierte_drucksachen: ["22/13952"]
 format_erkannt: true
 quelle: "https://www.buergerschaft-hh.de/parldok/dokument/106010"
 pdf: "https://www.buergerschaft-hh.de/parldok/dokument/106010/23_06065_wasserstoffwirtschaft_in_hamburg_was_leisten_die_stabsstelle_und_die_wasserstoffpartnerschaften_mit_suedamerika"
-abgerufen: "2026-11-24"
+abgerufen: "2026-12-01"
 generator: "ska_archiv 1.0"
 ---
 
@@ -28,7 +28,7 @@ generator: "ska_archiv 1.0"
 > Schriftliche Kleine Anfrage des Abgeordneten Prof. Dr. Michael Becken (CDU) vom 23.11.26 und Antwort des Senats · Drucksache vom 23.11.2026  
 > [ParlDok](https://www.buergerschaft-hh.de/parldok/dokument/106010) · [PDF](https://www.buergerschaft-hh.de/parldok/dokument/106010/23_06065_wasserstoffwirtschaft_in_hamburg_was_leisten_die_stabsstelle_und_die_wasserstoffpartnerschaften_mit_suedamerika)
 >
-> **Hinweis:** Die Antwort des Senats lag beim Abruf am 24.11.2026 nicht vor.
+> **Hinweis:** Die Antwort des Senats lag beim Abruf am 01.12.2026 nicht vor.
 
 ## Einleitung für die Fragen
 

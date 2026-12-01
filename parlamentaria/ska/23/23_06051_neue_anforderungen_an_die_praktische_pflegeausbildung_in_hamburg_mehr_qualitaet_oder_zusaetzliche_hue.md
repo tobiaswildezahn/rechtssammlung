@@ -19,7 +19,7 @@ zitierte_drucksachen: []
 format_erkannt: true
 quelle: "https://www.buergerschaft-hh.de/parldok/dokument/105996"
 pdf: "https://www.buergerschaft-hh.de/parldok/dokument/105996/23_06051_neue_anforderungen_an_die_praktische_pflegeausbildung_in_hamburg_mehr_qualitaet_oder_zusaetzliche_huerden_fuer_ausbildungsbetriebe"
-abgerufen: "2026-11-24"
+abgerufen: "2026-12-01"
 generator: "ska_archiv 1.0"
 ---
 
@@ -28,7 +28,7 @@ generator: "ska_archiv 1.0"
 > Schriftliche Kleine Anfrage der Abgeordneten Christin Christ (CDU) vom 23.11.26 und Antwort des Senats · Drucksache vom 23.11.2026  
 > [ParlDok](https://www.buergerschaft-hh.de/parldok/dokument/105996) · [PDF](https://www.buergerschaft-hh.de/parldok/dokument/105996/23_06051_neue_anforderungen_an_die_praktische_pflegeausbildung_in_hamburg_mehr_qualitaet_oder_zusaetzliche_huerden_fuer_ausbildungsbetriebe)
 >
-> **Hinweis:** Die Antwort des Senats lag beim Abruf am 24.11.2026 nicht vor.
+> **Hinweis:** Die Antwort des Senats lag beim Abruf am 01.12.2026 nicht vor.
 
 ## Einleitung für die Fragen
 

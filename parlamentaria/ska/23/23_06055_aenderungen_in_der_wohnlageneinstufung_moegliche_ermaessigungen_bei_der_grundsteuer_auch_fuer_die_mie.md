@@ -19,7 +19,7 @@ zitierte_drucksachen: []
 format_erkannt: true
 quelle: "https://www.buergerschaft-hh.de/parldok/dokument/106006"
 pdf: "https://www.buergerschaft-hh.de/parldok/dokument/106006/23_06055_aenderungen_in_der_wohnlageneinstufung_moegliche_ermaessigungen_bei_der_grundsteuer_auch_fuer_die_mieter_innen_gewaehrleisten"
-abgerufen: "2026-11-24"
+abgerufen: "2026-12-01"
 generator: "ska_archiv 1.0"
 ---
 
@@ -28,7 +28,7 @@ generator: "ska_archiv 1.0"
 > Schriftliche Kleine Anfrage der Abgeordneten Heike Sudmann (Die Linke) vom 23.11.26 und Antwort des Senats · Drucksache vom 23.11.2026  
 > [ParlDok](https://www.buergerschaft-hh.de/parldok/dokument/106006) · [PDF](https://www.buergerschaft-hh.de/parldok/dokument/106006/23_06055_aenderungen_in_der_wohnlageneinstufung_moegliche_ermaessigungen_bei_der_grundsteuer_auch_fuer_die_mieter_innen_gewaehrleisten)
 >
-> **Hinweis:** Die Antwort des Senats lag beim Abruf am 24.11.2026 nicht vor.
+> **Hinweis:** Die Antwort des Senats lag beim Abruf am 01.12.2026 nicht vor.
 
 ## Einleitung für die Fragen
 

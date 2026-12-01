@@ -5,30 +5,28 @@ wahlperiode: 23
 id: 105932
 titel: "Windelpartys auf Kinderspielplätzen – auch in Hamburg?"
 datum_anfrage: "2026-11-13"
-datum_drucksache: "2026-11-13"
+datum_drucksache: "2026-11-20"
 urheber: ["Eugen Seiler"]
 fraktionen: ["AfD"]
-vorgang: null
+vorgang: 89799
 seiten: 2
 fragen: 12
 einzelfragen: 12
-antwortbloecke: 0
-beantwortet: false
-status: "unbeantwortet"
+antwortbloecke: 2
+beantwortet: true
+status: "beantwortet"
 zitierte_drucksachen: []
 format_erkannt: true
 quelle: "https://www.buergerschaft-hh.de/parldok/dokument/105932"
 pdf: "https://www.buergerschaft-hh.de/parldok/dokument/105932/23_05989_windelpartys_auf_kinderspielplaetzen_auch_in_hamburg"
-abgerufen: "2026-11-24"
+abgerufen: "2026-12-01"
 generator: "ska_archiv 1.0"
 ---
 
 # Drs. 23/5989: Windelpartys auf Kinderspielplätzen – auch in Hamburg?
 
-> Schriftliche Kleine Anfrage des Abgeordneten Eugen Seiler (AfD) vom 13.11.26 und Antwort des Senats · Drucksache vom 13.11.2026  
+> Schriftliche Kleine Anfrage des Abgeordneten Eugen Seiler (AfD) vom 13.11.26 und Antwort des Senats · Drucksache vom 20.11.2026  
 > [ParlDok](https://www.buergerschaft-hh.de/parldok/dokument/105932) · [PDF](https://www.buergerschaft-hh.de/parldok/dokument/105932/23_05989_windelpartys_auf_kinderspielplaetzen_auch_in_hamburg)
->
-> **Hinweis:** Die Antwort des Senats lag beim Abruf am 24.11.2026 nicht vor.
 
 ## Einleitung für die Fragen
 
@@ -37,6 +35,12 @@ SWR Aktuell berichtete im Oktober 2026 über ein Treffen der sogenannten Adult-B
 Die Bilder lösten in sozialen Netzwerken eine Debatte über die Nutzung von Spielstätten für solche Treffen aus. Ein vom SWR befragter Teilnehmer erklärte, die Veranstaltungen fänden nach Ende der regulären Öffnungszeiten statt. Zutritt hätten ausschließlich Personen ab 18 Jahren.
 
 Vor diesem Hintergrund frage ich den Senat:
+
+## Einleitung für die Antworten des Senats
+
+Der für Familie zuständigen Behörde liegen keine Erkenntnisse über Gruppen, Initiativen oder Veranstaltungen der sogenannten Adult-Baby-/Diaper-Lover-Szene (ABDL) in Hamburg vor. Auch sind der für Familie zuständigen Behörde keine entsprechenden Veranstaltungen in öffentlichen oder öffentlich geförderten Einrichtungen bekannt.
+
+Dies vorausgeschickt, beantwortet der Senat die Fragen wie folgt:
 
 ## Fragen und Antworten
 
@@ -84,6 +88,14 @@ Wie beurteilt der Senat ABDL-Veranstaltungen in Hamburg insgesamt?
 
 Wie bewertet der Senat insbesondere die Nutzung von Einrichtungen für Kinder für solche Treffen?
 
+#### Antwort zu Fragen 1 bis 11
+
+Siehe Vorbemerkung.
+
 ### Frage 12
 
 Welche Vorgaben zum Jugendschutz und zur Trennung vom regulären Kinderbetrieb gelten dabei aus Sicht des Senats?
+
+#### Antwort zu Frage 12
+
+Für öffentliche Spielplätze bestehen keine generellen jugendschutzrechtlichen Vorgaben zu Öffnungszeiten oder zur zeitlichen Trennung unterschiedlicher Nutzergruppen; eine anderweitige Nutzung darf den regulären Spielbetrieb von Kindern nicht beeinträchtigen und muss mit der Zweckbestimmung des Spielplatzes vereinbar sein.

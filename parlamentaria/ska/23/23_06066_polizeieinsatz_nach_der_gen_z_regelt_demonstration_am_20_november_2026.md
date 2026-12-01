@@ -19,7 +19,7 @@ zitierte_drucksachen: ["23/5858"]
 format_erkannt: true
 quelle: "https://www.buergerschaft-hh.de/parldok/dokument/106011"
 pdf: "https://www.buergerschaft-hh.de/parldok/dokument/106011/23_06066_polizeieinsatz_nach_der_gen_z_regelt_demonstration_am_20_november_2026"
-abgerufen: "2026-11-24"
+abgerufen: "2026-12-01"
 generator: "ska_archiv 1.0"
 ---
 
@@ -28,7 +28,7 @@ generator: "ska_archiv 1.0"
 > Schriftliche Kleine Anfrage der Abgeordneten Deniz Çelik und Marco Hosemann (Die Linke) vom 23.11.26 und Antwort des Senats · Drucksache vom 23.11.2026  
 > [ParlDok](https://www.buergerschaft-hh.de/parldok/dokument/106011) · [PDF](https://www.buergerschaft-hh.de/parldok/dokument/106011/23_06066_polizeieinsatz_nach_der_gen_z_regelt_demonstration_am_20_november_2026)
 >
-> **Hinweis:** Die Antwort des Senats lag beim Abruf am 24.11.2026 nicht vor.
+> **Hinweis:** Die Antwort des Senats lag beim Abruf am 01.12.2026 nicht vor.
 
 ## Einleitung für die Fragen
 

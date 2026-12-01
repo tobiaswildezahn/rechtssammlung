@@ -19,7 +19,7 @@ zitierte_drucksachen: []
 format_erkannt: true
 quelle: "https://www.buergerschaft-hh.de/parldok/dokument/106005"
 pdf: "https://www.buergerschaft-hh.de/parldok/dokument/106005/23_06054_auswirkungen_der_bundeskuerzungen_bei_avb_jmd_mbe_sprach_und_integrationskursen_auf_hamburg"
-abgerufen: "2026-11-24"
+abgerufen: "2026-12-01"
 generator: "ska_archiv 1.0"
 ---
 
@@ -28,7 +28,7 @@ generator: "ska_archiv 1.0"
 > Schriftliche Kleine Anfrage der Abgeordneten Dr. Carola Ensslen (Die Linke) vom 23.11.26 und Antwort des Senats · Drucksache vom 23.11.2026  
 > [ParlDok](https://www.buergerschaft-hh.de/parldok/dokument/106005) · [PDF](https://www.buergerschaft-hh.de/parldok/dokument/106005/23_06054_auswirkungen_der_bundeskuerzungen_bei_avb_jmd_mbe_sprach_und_integrationskursen_auf_hamburg)
 >
-> **Hinweis:** Die Antwort des Senats lag beim Abruf am 24.11.2026 nicht vor.
+> **Hinweis:** Die Antwort des Senats lag beim Abruf am 01.12.2026 nicht vor.
 
 ## Einleitung für die Fragen
 

@@ -19,7 +19,7 @@ zitierte_drucksachen: ["23/5834", "23/4992", "23/4950"]
 format_erkannt: true
 quelle: "https://www.buergerschaft-hh.de/parldok/dokument/105995"
 pdf: "https://www.buergerschaft-hh.de/parldok/dokument/105995/23_06050_massnahmen_in_farmsen_berne_und_steilshoop_vii"
-abgerufen: "2026-11-24"
+abgerufen: "2026-12-01"
 generator: "ska_archiv 1.0"
 ---
 
@@ -28,7 +28,7 @@ generator: "ska_archiv 1.0"
 > Schriftliche Kleine Anfrage des Abgeordneten Sandro Kappe (CDU) vom 23.11.26 und Antwort des Senats · Drucksache vom 23.11.2026  
 > [ParlDok](https://www.buergerschaft-hh.de/parldok/dokument/105995) · [PDF](https://www.buergerschaft-hh.de/parldok/dokument/105995/23_06050_massnahmen_in_farmsen_berne_und_steilshoop_vii)
 >
-> **Hinweis:** Die Antwort des Senats lag beim Abruf am 24.11.2026 nicht vor.
+> **Hinweis:** Die Antwort des Senats lag beim Abruf am 01.12.2026 nicht vor.
 
 ## Einleitung für die Fragen
 

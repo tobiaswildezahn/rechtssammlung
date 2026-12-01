@@ -19,7 +19,7 @@ zitierte_drucksachen: ["22/13534", "22/17851", "23/4435"]
 format_erkannt: true
 quelle: "https://www.buergerschaft-hh.de/parldok/dokument/105979"
 pdf: "https://www.buergerschaft-hh.de/parldok/dokument/105979/23_06038_transparenz_zum_kita_gutschein_system_2025_2027_leistungsentgelte_nach_leistungsarten_sowie_betreuungszeiten_und_betreuungsquoten"
-abgerufen: "2026-11-24"
+abgerufen: "2026-12-01"
 generator: "ska_archiv 1.0"
 ---
 
@@ -28,7 +28,7 @@ generator: "ska_archiv 1.0"
 > Schriftliche Kleine Anfrage des Abgeordneten Thomas Meyer (Die Linke) vom 20.11.26 und Antwort des Senats · Drucksache vom 20.11.2026  
 > [ParlDok](https://www.buergerschaft-hh.de/parldok/dokument/105979) · [PDF](https://www.buergerschaft-hh.de/parldok/dokument/105979/23_06038_transparenz_zum_kita_gutschein_system_2025_2027_leistungsentgelte_nach_leistungsarten_sowie_betreuungszeiten_und_betreuungsquoten)
 >
-> **Hinweis:** Die Antwort des Senats lag beim Abruf am 24.11.2026 nicht vor.
+> **Hinweis:** Die Antwort des Senats lag beim Abruf am 01.12.2026 nicht vor.
 
 ## Einleitung für die Fragen
 

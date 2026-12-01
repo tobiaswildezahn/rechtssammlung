@@ -19,7 +19,7 @@ zitierte_drucksachen: []
 format_erkannt: true
 quelle: "https://www.buergerschaft-hh.de/parldok/dokument/105980"
 pdf: "https://www.buergerschaft-hh.de/parldok/dokument/105980/23_06039_gefaehrderansprachen_polizeiliche_kontakte_zu_schulen_und_warnung_des_innensenators_vor_der_teilnahme_an_protesten_der_initiative_gen_z_regelt_am_20_n"
-abgerufen: "2026-11-24"
+abgerufen: "2026-12-01"
 generator: "ska_archiv 1.0"
 ---
 
@@ -28,7 +28,7 @@ generator: "ska_archiv 1.0"
 > Schriftliche Kleine Anfrage des Abgeordneten Deniz Çelik (Die Linke) vom 20.11.26 und Antwort des Senats · Drucksache vom 20.11.2026  
 > [ParlDok](https://www.buergerschaft-hh.de/parldok/dokument/105980) · [PDF](https://www.buergerschaft-hh.de/parldok/dokument/105980/23_06039_gefaehrderansprachen_polizeiliche_kontakte_zu_schulen_und_warnung_des_innensenators_vor_der_teilnahme_an_protesten_der_initiative_gen_z_regelt_am_20_n)
 >
-> **Hinweis:** Die Antwort des Senats lag beim Abruf am 24.11.2026 nicht vor.
+> **Hinweis:** Die Antwort des Senats lag beim Abruf am 01.12.2026 nicht vor.
 
 ## Einleitung für die Fragen
 

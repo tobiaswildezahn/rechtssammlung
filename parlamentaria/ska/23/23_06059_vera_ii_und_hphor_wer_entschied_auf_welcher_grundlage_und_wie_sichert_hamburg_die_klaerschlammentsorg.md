@@ -19,7 +19,7 @@ zitierte_drucksachen: ["23/5991", "23/5448"]
 format_erkannt: true
 quelle: "https://www.buergerschaft-hh.de/parldok/dokument/106009"
 pdf: "https://www.buergerschaft-hh.de/parldok/dokument/106009/23_06059_vera_ii_und_hphor_wer_entschied_auf_welcher_grundlage_und_wie_sichert_hamburg_die_klaerschlammentsorgung_ab_2029"
-abgerufen: "2026-11-24"
+abgerufen: "2026-12-01"
 generator: "ska_archiv 1.0"
 ---
 
@@ -28,7 +28,7 @@ generator: "ska_archiv 1.0"
 > Schriftliche Kleine Anfrage des Abgeordneten Sandro Kappe (CDU) vom 23.11.26 und Antwort des Senats · Drucksache vom 23.11.2026  
 > [ParlDok](https://www.buergerschaft-hh.de/parldok/dokument/106009) · [PDF](https://www.buergerschaft-hh.de/parldok/dokument/106009/23_06059_vera_ii_und_hphor_wer_entschied_auf_welcher_grundlage_und_wie_sichert_hamburg_die_klaerschlammentsorgung_ab_2029)
 >
-> **Hinweis:** Die Antwort des Senats lag beim Abruf am 24.11.2026 nicht vor.
+> **Hinweis:** Die Antwort des Senats lag beim Abruf am 01.12.2026 nicht vor.
 
 ## Einleitung für die Fragen
 

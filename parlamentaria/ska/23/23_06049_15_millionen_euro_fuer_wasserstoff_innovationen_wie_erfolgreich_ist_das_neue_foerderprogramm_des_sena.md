@@ -19,7 +19,7 @@ zitierte_drucksachen: []
 format_erkannt: true
 quelle: "https://www.buergerschaft-hh.de/parldok/dokument/105982"
 pdf: "https://www.buergerschaft-hh.de/parldok/dokument/105982/23_06049_15_millionen_euro_fuer_wasserstoff_innovationen_wie_erfolgreich_ist_das_neue_foerderprogramm_des_senats"
-abgerufen: "2026-11-24"
+abgerufen: "2026-12-01"
 generator: "ska_archiv 1.0"
 ---
 
@@ -28,7 +28,7 @@ generator: "ska_archiv 1.0"
 > Schriftliche Kleine Anfrage des Abgeordneten Prof. Dr. Michael Becken (CDU) vom 20.11.26 und Antwort des Senats · Drucksache vom 20.11.2026  
 > [ParlDok](https://www.buergerschaft-hh.de/parldok/dokument/105982) · [PDF](https://www.buergerschaft-hh.de/parldok/dokument/105982/23_06049_15_millionen_euro_fuer_wasserstoff_innovationen_wie_erfolgreich_ist_das_neue_foerderprogramm_des_senats)
 >
-> **Hinweis:** Die Antwort des Senats lag beim Abruf am 24.11.2026 nicht vor.
+> **Hinweis:** Die Antwort des Senats lag beim Abruf am 01.12.2026 nicht vor.
 
 ## Einleitung für die Fragen
 

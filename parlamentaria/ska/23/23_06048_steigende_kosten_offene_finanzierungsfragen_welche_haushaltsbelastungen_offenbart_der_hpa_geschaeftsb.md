@@ -19,7 +19,7 @@ zitierte_drucksachen: []
 format_erkannt: true
 quelle: "https://www.buergerschaft-hh.de/parldok/dokument/105981"
 pdf: "https://www.buergerschaft-hh.de/parldok/dokument/105981/23_06048_steigende_kosten_offene_finanzierungsfragen_welche_haushaltsbelastungen_offenbart_der_hpa_geschaeftsbericht_2025"
-abgerufen: "2026-11-24"
+abgerufen: "2026-12-01"
 generator: "ska_archiv 1.0"
 ---
 
@@ -28,7 +28,7 @@ generator: "ska_archiv 1.0"
 > Schriftliche Kleine Anfrage der Abgeordneten Thilo Kleibauer und Dr. Antonia-Katharina Goldner (CDU) vom 20.11.26 und Antwort des Senats · Drucksache vom 20.11.2026  
 > [ParlDok](https://www.buergerschaft-hh.de/parldok/dokument/105981) · [PDF](https://www.buergerschaft-hh.de/parldok/dokument/105981/23_06048_steigende_kosten_offene_finanzierungsfragen_welche_haushaltsbelastungen_offenbart_der_hpa_geschaeftsbericht_2025)
 >
-> **Hinweis:** Die Antwort des Senats lag beim Abruf am 24.11.2026 nicht vor.
+> **Hinweis:** Die Antwort des Senats lag beim Abruf am 01.12.2026 nicht vor.
 
 ## Einleitung für die Fragen
 
