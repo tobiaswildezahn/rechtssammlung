@@ -19,7 +19,7 @@ zitierte_drucksachen: []
 format_erkannt: true
 quelle: "https://www.buergerschaft-hh.de/parldok/dokument/106038"
 pdf: "https://www.buergerschaft-hh.de/parldok/dokument/106038/23_06091_brandserie_in_billstedt_was_sind_die_hintergruende"
-abgerufen: "2026-11-27"
+abgerufen: "2026-12-04"
 generator: "ska_archiv 1.0"
 ---
 
@@ -28,7 +28,7 @@ generator: "ska_archiv 1.0"
 > Schriftliche Kleine Anfrage der Abgeordneten Dirk Nockemann und Benjamin Mennerich (AfD) vom 25.11.26 und Antwort des Senats · Drucksache vom 25.11.2026  
 > [ParlDok](https://www.buergerschaft-hh.de/parldok/dokument/106038) · [PDF](https://www.buergerschaft-hh.de/parldok/dokument/106038/23_06091_brandserie_in_billstedt_was_sind_die_hintergruende)
 >
-> **Hinweis:** Die Antwort des Senats lag beim Abruf am 27.11.2026 nicht vor.
+> **Hinweis:** Die Antwort des Senats lag beim Abruf am 04.12.2026 nicht vor.
 
 ## Einleitung für die Fragen
 

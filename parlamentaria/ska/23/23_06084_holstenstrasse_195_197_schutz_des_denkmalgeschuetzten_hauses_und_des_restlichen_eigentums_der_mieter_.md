@@ -19,7 +19,7 @@ zitierte_drucksachen: ["23/5096"]
 format_erkannt: true
 quelle: "https://www.buergerschaft-hh.de/parldok/dokument/106023"
 pdf: "https://www.buergerschaft-hh.de/parldok/dokument/106023/23_06084_holstenstrasse_195_197_schutz_des_denkmalgeschuetzten_hauses_und_des_restlichen_eigentums_der_mieter_innen_oder_der_interessen_des_hauseigentuemers"
-abgerufen: "2026-11-27"
+abgerufen: "2026-12-04"
 generator: "ska_archiv 1.0"
 ---
 
@@ -28,7 +28,7 @@ generator: "ska_archiv 1.0"
 > Schriftliche Kleine Anfrage der Abgeordneten Heike Sudmann (Die Linke) vom 24.11.26 und Antwort des Senats · Drucksache vom 24.11.2026  
 > [ParlDok](https://www.buergerschaft-hh.de/parldok/dokument/106023) · [PDF](https://www.buergerschaft-hh.de/parldok/dokument/106023/23_06084_holstenstrasse_195_197_schutz_des_denkmalgeschuetzten_hauses_und_des_restlichen_eigentums_der_mieter_innen_oder_der_interessen_des_hauseigentuemers)
 >
-> **Hinweis:** Die Antwort des Senats lag beim Abruf am 27.11.2026 nicht vor.
+> **Hinweis:** Die Antwort des Senats lag beim Abruf am 04.12.2026 nicht vor.
 
 ## Einleitung für die Fragen
 

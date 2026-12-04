@@ -19,7 +19,7 @@ zitierte_drucksachen: ["23/5359"]
 format_erkannt: true
 quelle: "https://www.buergerschaft-hh.de/parldok/dokument/106028"
 pdf: "https://www.buergerschaft-hh.de/parldok/dokument/106028/23_06088_drohnenvorfall_am_hamburger_flughafen_und_folgen_fuer_den_flugbetrieb"
-abgerufen: "2026-11-27"
+abgerufen: "2026-12-04"
 generator: "ska_archiv 1.0"
 ---
 
@@ -28,7 +28,7 @@ generator: "ska_archiv 1.0"
 > Schriftliche Kleine Anfrage des Abgeordneten Dirk Nockemann (AfD) vom 24.11.26 und Antwort des Senats · Drucksache vom 24.11.2026  
 > [ParlDok](https://www.buergerschaft-hh.de/parldok/dokument/106028) · [PDF](https://www.buergerschaft-hh.de/parldok/dokument/106028/23_06088_drohnenvorfall_am_hamburger_flughafen_und_folgen_fuer_den_flugbetrieb)
 >
-> **Hinweis:** Die Antwort des Senats lag beim Abruf am 27.11.2026 nicht vor.
+> **Hinweis:** Die Antwort des Senats lag beim Abruf am 04.12.2026 nicht vor.
 
 ## Einleitung für die Fragen
 

@@ -19,7 +19,7 @@ zitierte_drucksachen: ["22/9855", "22/12574", "22/16667"]
 format_erkannt: true
 quelle: "https://www.buergerschaft-hh.de/parldok/dokument/106045"
 pdf: "https://www.buergerschaft-hh.de/parldok/dokument/106045/23_06072_hamburger_hygienesiegel_mehr_transparenz_fuer_verbraucher_oder_ein_auslaufmodell"
-abgerufen: "2026-11-27"
+abgerufen: "2026-12-04"
 generator: "ska_archiv 1.0"
 ---
 
@@ -28,7 +28,7 @@ generator: "ska_archiv 1.0"
 > Schriftliche Kleine Anfrage der Abgeordneten André Trepoll und Stefanie Blaschka (CDU) vom 24.11.26 und Antwort des Senats · Drucksache vom 24.11.2026  
 > [ParlDok](https://www.buergerschaft-hh.de/parldok/dokument/106045) · [PDF](https://www.buergerschaft-hh.de/parldok/dokument/106045/23_06072_hamburger_hygienesiegel_mehr_transparenz_fuer_verbraucher_oder_ein_auslaufmodell)
 >
-> **Hinweis:** Die Antwort des Senats lag beim Abruf am 27.11.2026 nicht vor.
+> **Hinweis:** Die Antwort des Senats lag beim Abruf am 04.12.2026 nicht vor.
 
 ## Einleitung für die Fragen
 

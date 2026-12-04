@@ -19,7 +19,7 @@ zitierte_drucksachen: ["23/5570", "23/1703", "23/829", "23/2144", "22/10931", "2
 format_erkannt: true
 quelle: "https://www.buergerschaft-hh.de/parldok/dokument/106018"
 pdf: "https://www.buergerschaft-hh.de/parldok/dokument/106018/23_06079_einstweilige_unterbringung_im_justizvollzug_wie_haelt_es_der_senat_mit_der_umsetzung_gerichtlicher_entscheidungen"
-abgerufen: "2026-11-27"
+abgerufen: "2026-12-04"
 generator: "ska_archiv 1.0"
 ---
 
@@ -28,7 +28,7 @@ generator: "ska_archiv 1.0"
 > Schriftliche Kleine Anfrage der Abgeordneten Richard Seelmaecker und Christin Christ (CDU) vom 24.11.26 und Antwort des Senats · Drucksache vom 24.11.2026  
 > [ParlDok](https://www.buergerschaft-hh.de/parldok/dokument/106018) · [PDF](https://www.buergerschaft-hh.de/parldok/dokument/106018/23_06079_einstweilige_unterbringung_im_justizvollzug_wie_haelt_es_der_senat_mit_der_umsetzung_gerichtlicher_entscheidungen)
 >
-> **Hinweis:** Die Antwort des Senats lag beim Abruf am 27.11.2026 nicht vor.
+> **Hinweis:** Die Antwort des Senats lag beim Abruf am 04.12.2026 nicht vor.
 
 ## Einleitung für die Fragen
 

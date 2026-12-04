@@ -19,7 +19,7 @@ zitierte_drucksachen: ["23/5777"]
 format_erkannt: true
 quelle: "https://www.buergerschaft-hh.de/parldok/dokument/106039"
 pdf: "https://www.buergerschaft-hh.de/parldok/dokument/106039/23_06092_verzoegerung_in_der_inbetriebnahme_der_neuen_jugendanstalt"
-abgerufen: "2026-11-27"
+abgerufen: "2026-12-04"
 generator: "ska_archiv 1.0"
 ---
 
@@ -28,7 +28,7 @@ generator: "ska_archiv 1.0"
 > Schriftliche Kleine Anfrage der Abgeordneten Lena Zagst (GRÜNE) vom 25.11.26 und Antwort des Senats · Drucksache vom 25.11.2026  
 > [ParlDok](https://www.buergerschaft-hh.de/parldok/dokument/106039) · [PDF](https://www.buergerschaft-hh.de/parldok/dokument/106039/23_06092_verzoegerung_in_der_inbetriebnahme_der_neuen_jugendanstalt)
 >
-> **Hinweis:** Die Antwort des Senats lag beim Abruf am 27.11.2026 nicht vor.
+> **Hinweis:** Die Antwort des Senats lag beim Abruf am 04.12.2026 nicht vor.
 
 ## Einleitung für die Fragen
 

@@ -19,7 +19,7 @@ zitierte_drucksachen: ["23/5942"]
 format_erkannt: true
 quelle: "https://www.buergerschaft-hh.de/parldok/dokument/106046"
 pdf: "https://www.buergerschaft-hh.de/parldok/dokument/106046/23_06073_age_friendly_city_wie_seniorenfreundlich_ist_die_politik_des_senats_wirklich_ii"
-abgerufen: "2026-11-27"
+abgerufen: "2026-12-04"
 generator: "ska_archiv 1.0"
 ---
 
@@ -28,7 +28,7 @@ generator: "ska_archiv 1.0"
 > Schriftliche Kleine Anfrage des Abgeordneten Andreas Grutzeck (CDU) vom 24.11.26 und Antwort des Senats · Drucksache vom 24.11.2026  
 > [ParlDok](https://www.buergerschaft-hh.de/parldok/dokument/106046) · [PDF](https://www.buergerschaft-hh.de/parldok/dokument/106046/23_06073_age_friendly_city_wie_seniorenfreundlich_ist_die_politik_des_senats_wirklich_ii)
 >
-> **Hinweis:** Die Antwort des Senats lag beim Abruf am 27.11.2026 nicht vor.
+> **Hinweis:** Die Antwort des Senats lag beim Abruf am 04.12.2026 nicht vor.
 
 ## Einleitung für die Fragen
 

@@ -19,7 +19,7 @@ zitierte_drucksachen: ["23/1909", "23/2172"]
 format_erkannt: true
 quelle: "https://www.buergerschaft-hh.de/parldok/dokument/106019"
 pdf: "https://www.buergerschaft-hh.de/parldok/dokument/106019/23_06080_millionen_debakel_am_gerhart_hauptmann_platz_was_ist_aus_den_angekuendigten_regressforderungen_geworden"
-abgerufen: "2026-11-27"
+abgerufen: "2026-12-04"
 generator: "ska_archiv 1.0"
 ---
 
@@ -28,7 +28,7 @@ generator: "ska_archiv 1.0"
 > Schriftliche Kleine Anfrage der Abgeordneten Dr. Kaja Steffens (CDU) vom 24.11.26 und Antwort des Senats · Drucksache vom 24.11.2026  
 > [ParlDok](https://www.buergerschaft-hh.de/parldok/dokument/106019) · [PDF](https://www.buergerschaft-hh.de/parldok/dokument/106019/23_06080_millionen_debakel_am_gerhart_hauptmann_platz_was_ist_aus_den_angekuendigten_regressforderungen_geworden)
 >
-> **Hinweis:** Die Antwort des Senats lag beim Abruf am 27.11.2026 nicht vor.
+> **Hinweis:** Die Antwort des Senats lag beim Abruf am 04.12.2026 nicht vor.
 
 ## Einleitung für die Fragen
 

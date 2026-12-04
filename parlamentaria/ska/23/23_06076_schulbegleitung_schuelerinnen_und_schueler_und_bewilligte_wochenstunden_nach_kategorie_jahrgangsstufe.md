@@ -19,7 +19,7 @@ zitierte_drucksachen: ["23/4450", "23/4602", "23/4928", "22/13877", "22/16939"]
 format_erkannt: true
 quelle: "https://www.buergerschaft-hh.de/parldok/dokument/106015"
 pdf: "https://www.buergerschaft-hh.de/parldok/dokument/106015/23_06076_schulbegleitung_schuelerinnen_und_schueler_und_bewilligte_wochenstunden_nach_kategorie_jahrgangsstufe_und_sonderpaedagogischem_foerderbedarf_zum_31_ok"
-abgerufen: "2026-11-27"
+abgerufen: "2026-12-04"
 generator: "ska_archiv 1.0"
 ---
 
@@ -28,7 +28,7 @@ generator: "ska_archiv 1.0"
 > Schriftliche Kleine Anfrage der Abgeordneten Birgit Stöver (CDU) vom 24.11.26 und Antwort des Senats · Drucksache vom 24.11.2026  
 > [ParlDok](https://www.buergerschaft-hh.de/parldok/dokument/106015) · [PDF](https://www.buergerschaft-hh.de/parldok/dokument/106015/23_06076_schulbegleitung_schuelerinnen_und_schueler_und_bewilligte_wochenstunden_nach_kategorie_jahrgangsstufe_und_sonderpaedagogischem_foerderbedarf_zum_31_ok)
 >
-> **Hinweis:** Die Antwort des Senats lag beim Abruf am 27.11.2026 nicht vor.
+> **Hinweis:** Die Antwort des Senats lag beim Abruf am 04.12.2026 nicht vor.
 
 ## Einleitung für die Fragen
 

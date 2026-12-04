@@ -19,7 +19,7 @@ zitierte_drucksachen: ["23/5777", "23/1385"]
 format_erkannt: true
 quelle: "https://www.buergerschaft-hh.de/parldok/dokument/106042"
 pdf: "https://www.buergerschaft-hh.de/parldok/dokument/106042/23_06095_verschobener_umzug_der_jugendanstalt_nach_billwerder_und_moegliche_mehrkosten"
-abgerufen: "2026-11-27"
+abgerufen: "2026-12-04"
 generator: "ska_archiv 1.0"
 ---
 
@@ -28,7 +28,7 @@ generator: "ska_archiv 1.0"
 > Schriftliche Kleine Anfrage des Abgeordneten Dirk Nockemann (AfD) vom 25.11.26 und Antwort des Senats · Drucksache vom 25.11.2026  
 > [ParlDok](https://www.buergerschaft-hh.de/parldok/dokument/106042) · [PDF](https://www.buergerschaft-hh.de/parldok/dokument/106042/23_06095_verschobener_umzug_der_jugendanstalt_nach_billwerder_und_moegliche_mehrkosten)
 >
-> **Hinweis:** Die Antwort des Senats lag beim Abruf am 27.11.2026 nicht vor.
+> **Hinweis:** Die Antwort des Senats lag beim Abruf am 04.12.2026 nicht vor.
 
 ## Einleitung für die Fragen
 

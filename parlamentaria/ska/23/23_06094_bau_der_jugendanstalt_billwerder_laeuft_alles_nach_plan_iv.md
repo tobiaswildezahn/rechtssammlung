@@ -19,7 +19,7 @@ zitierte_drucksachen: ["23/5777"]
 format_erkannt: true
 quelle: "https://www.buergerschaft-hh.de/parldok/dokument/106041"
 pdf: "https://www.buergerschaft-hh.de/parldok/dokument/106041/23_06094_bau_der_jugendanstalt_billwerder_laeuft_alles_nach_plan_iv"
-abgerufen: "2026-11-27"
+abgerufen: "2026-12-04"
 generator: "ska_archiv 1.0"
 ---
 
@@ -28,7 +28,7 @@ generator: "ska_archiv 1.0"
 > Schriftliche Kleine Anfrage des Abgeordneten Richard Seelmaecker (CDU) vom 25.11.26 und Antwort des Senats · Drucksache vom 25.11.2026  
 > [ParlDok](https://www.buergerschaft-hh.de/parldok/dokument/106041) · [PDF](https://www.buergerschaft-hh.de/parldok/dokument/106041/23_06094_bau_der_jugendanstalt_billwerder_laeuft_alles_nach_plan_iv)
 >
-> **Hinweis:** Die Antwort des Senats lag beim Abruf am 27.11.2026 nicht vor.
+> **Hinweis:** Die Antwort des Senats lag beim Abruf am 04.12.2026 nicht vor.
 
 ## Einleitung für die Fragen
 
