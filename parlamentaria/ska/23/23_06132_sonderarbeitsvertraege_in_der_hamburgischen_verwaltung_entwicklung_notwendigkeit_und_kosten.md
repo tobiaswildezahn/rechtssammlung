@@ -19,7 +19,7 @@ zitierte_drucksachen: ["23/6033", "22/16268"]
 format_erkannt: true
 quelle: "https://www.buergerschaft-hh.de/parldok/dokument/106085"
 pdf: "https://www.buergerschaft-hh.de/parldok/dokument/106085/23_06132_sonderarbeitsvertraege_in_der_hamburgischen_verwaltung_entwicklung_notwendigkeit_und_kosten"
-abgerufen: "2026-12-01"
+abgerufen: "2026-12-08"
 generator: "ska_archiv 1.0"
 ---
 
@@ -28,7 +28,7 @@ generator: "ska_archiv 1.0"
 > Schriftliche Kleine Anfrage des Abgeordneten Stefan Bereuter (CDU) vom 30.11.26 und Antwort des Senats · Drucksache vom 30.11.2026  
 > [ParlDok](https://www.buergerschaft-hh.de/parldok/dokument/106085) · [PDF](https://www.buergerschaft-hh.de/parldok/dokument/106085/23_06132_sonderarbeitsvertraege_in_der_hamburgischen_verwaltung_entwicklung_notwendigkeit_und_kosten)
 >
-> **Hinweis:** Die Antwort des Senats lag beim Abruf am 01.12.2026 nicht vor.
+> **Hinweis:** Die Antwort des Senats lag beim Abruf am 08.12.2026 nicht vor.
 
 ## Einleitung für die Fragen
 

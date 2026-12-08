@@ -19,7 +19,7 @@ zitierte_drucksachen: []
 format_erkannt: true
 quelle: "https://www.buergerschaft-hh.de/parldok/dokument/106093"
 pdf: "https://www.buergerschaft-hh.de/parldok/dokument/106093/23_06140_zur_lage_der_hhla_betriebliche_probleme_an_den_terminals_und_umgeleitete_schiffsanlaeufe"
-abgerufen: "2026-12-01"
+abgerufen: "2026-12-08"
 generator: "ska_archiv 1.0"
 ---
 
@@ -28,7 +28,7 @@ generator: "ska_archiv 1.0"
 > Schriftliche Kleine Anfrage des Abgeordneten Kay Jäger (Die Linke) vom 30.11.26 und Antwort des Senats · Drucksache vom 30.11.2026  
 > [ParlDok](https://www.buergerschaft-hh.de/parldok/dokument/106093) · [PDF](https://www.buergerschaft-hh.de/parldok/dokument/106093/23_06140_zur_lage_der_hhla_betriebliche_probleme_an_den_terminals_und_umgeleitete_schiffsanlaeufe)
 >
-> **Hinweis:** Die Antwort des Senats lag beim Abruf am 01.12.2026 nicht vor.
+> **Hinweis:** Die Antwort des Senats lag beim Abruf am 08.12.2026 nicht vor.
 
 ## Einleitung für die Fragen
 

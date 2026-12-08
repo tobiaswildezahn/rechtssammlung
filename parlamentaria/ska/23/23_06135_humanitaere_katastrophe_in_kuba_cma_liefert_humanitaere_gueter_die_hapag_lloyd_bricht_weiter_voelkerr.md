@@ -19,7 +19,7 @@ zitierte_drucksachen: []
 format_erkannt: true
 quelle: "https://www.buergerschaft-hh.de/parldok/dokument/106088"
 pdf: "https://www.buergerschaft-hh.de/parldok/dokument/106088/23_06135_humanitaere_katastrophe_in_kuba_cma_liefert_humanitaere_gueter_die_hapag_lloyd_bricht_weiter_voelkerrecht_wann_wird_der_senat_seiner_verantwortung_ger"
-abgerufen: "2026-12-01"
+abgerufen: "2026-12-08"
 generator: "ska_archiv 1.0"
 ---
 
@@ -28,7 +28,7 @@ generator: "ska_archiv 1.0"
 > Schriftliche Kleine Anfrage des Abgeordneten David Stoop (Die Linke) vom 30.11.26 und Antwort des Senats · Drucksache vom 30.11.2026  
 > [ParlDok](https://www.buergerschaft-hh.de/parldok/dokument/106088) · [PDF](https://www.buergerschaft-hh.de/parldok/dokument/106088/23_06135_humanitaere_katastrophe_in_kuba_cma_liefert_humanitaere_gueter_die_hapag_lloyd_bricht_weiter_voelkerrecht_wann_wird_der_senat_seiner_verantwortung_ger)
 >
-> **Hinweis:** Die Antwort des Senats lag beim Abruf am 01.12.2026 nicht vor.
+> **Hinweis:** Die Antwort des Senats lag beim Abruf am 08.12.2026 nicht vor.
 
 ## Einleitung für die Fragen
 

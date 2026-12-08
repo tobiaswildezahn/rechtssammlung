@@ -19,7 +19,7 @@ zitierte_drucksachen: []
 format_erkannt: true
 quelle: "https://www.buergerschaft-hh.de/parldok/dokument/106095"
 pdf: "https://www.buergerschaft-hh.de/parldok/dokument/106095/23_06142_wohnraum_verstorbener_ohne_erben_schneller_freigeben_senat_muss_blockade_durch_ueberlastete_gerichte_beheben"
-abgerufen: "2026-12-01"
+abgerufen: "2026-12-08"
 generator: "ska_archiv 1.0"
 ---
 
@@ -28,7 +28,7 @@ generator: "ska_archiv 1.0"
 > Schriftliche Kleine Anfrage der Abgeordneten Heike Sudmann (Die Linke) vom 30.11.26 und Antwort des Senats · Drucksache vom 30.11.2026  
 > [ParlDok](https://www.buergerschaft-hh.de/parldok/dokument/106095) · [PDF](https://www.buergerschaft-hh.de/parldok/dokument/106095/23_06142_wohnraum_verstorbener_ohne_erben_schneller_freigeben_senat_muss_blockade_durch_ueberlastete_gerichte_beheben)
 >
-> **Hinweis:** Die Antwort des Senats lag beim Abruf am 01.12.2026 nicht vor.
+> **Hinweis:** Die Antwort des Senats lag beim Abruf am 08.12.2026 nicht vor.
 
 ## Einleitung für die Fragen
 

@@ -1,6 +1,6 @@
 # Schriftliche Kleine Anfragen der 23. Wahlperiode
 
-Stand: 04.12.2026 21:32 · 4120 von 4120 SKA als Markdown (100%) · Quelle: Parlamentsdatenbank der Hamburgischen Bürgerschaft (ParlDok) · erzeugt mit `ska_archiv`
+Stand: 08.12.2026 22:36 · 4161 von 4161 SKA als Markdown (100%) · Quelle: Parlamentsdatenbank der Hamburgischen Bürgerschaft (ParlDok) · erzeugt mit `ska_archiv`
 
 Je SKA eine Datei mit YAML-Frontmatter (Drucksache, Datum, Urheber, Fraktion, Zahl der Fragen, zitierte Drucksachen) und Abschnitten *Einleitung für die Fragen*, *Einleitung für die Antworten des Senats* und *Fragen und Antworten* (`### Frage n`, `#### Antwort zu …`). Tabellen aus den PDFs stehen als Zeilen im Fließtext. Alle Metadaten zusätzlich in `index.csv`.
 
@@ -8,11 +8,11 @@ Je SKA eine Datei mit YAML-Frontmatter (Drucksache, Datum, Urheber, Fraktion, Za
 
 | Fraktion | SKA |
 |---|---:|
-| CDU | 2440 |
-| Die Linke | 1056 |
-| AfD | 519 |
-| SPD | 70 |
-| GRÜNE | 26 |
+| CDU | 2464 |
+| Die Linke | 1067 |
+| AfD | 523 |
+| SPD | 71 |
+| GRÜNE | 27 |
 | fraktionslos | 20 |
 
 ## Nach Monat der Anfrage
@@ -39,7 +39,7 @@ Je SKA eine Datei mit YAML-Frontmatter (Drucksache, Datum, Urheber, Fraktion, Za
 | 2026-08 | 165 |
 | 2026-09 | 224 |
 | 2026-10 | 198 |
-| 2026-11 | 188 |
-| 2026-12 | 9 |
+| 2026-11 | 189 |
+| 2026-12 | 49 |
 
-79 SKA lagen beim Abruf noch ohne Antwort des Senats vor (`beantwortet: false`); sie werden bei den nächsten Läufen nachgeholt.
+105 SKA lagen beim Abruf noch ohne Antwort des Senats vor (`beantwortet: false`); sie werden bei den nächsten Läufen nachgeholt.

@@ -19,7 +19,7 @@ zitierte_drucksachen: ["21/8284"]
 format_erkannt: true
 quelle: "https://www.buergerschaft-hh.de/parldok/dokument/106097"
 pdf: "https://www.buergerschaft-hh.de/parldok/dokument/106097/23_06151_mietstufe_runter_wohngeld_runter_wie_wirkt_sich_die_geplante_neuzuordnung_der_mietenstufen_im_wohngeld_auf_hamburg_aus"
-abgerufen: "2026-12-01"
+abgerufen: "2026-12-08"
 generator: "ska_archiv 1.0"
 ---
 
@@ -28,7 +28,7 @@ generator: "ska_archiv 1.0"
 > Schriftliche Kleine Anfrage der Abgeordneten Olga Fritzsche (Die Linke) vom 30.11.26 und Antwort des Senats · Drucksache vom 30.11.2026  
 > [ParlDok](https://www.buergerschaft-hh.de/parldok/dokument/106097) · [PDF](https://www.buergerschaft-hh.de/parldok/dokument/106097/23_06151_mietstufe_runter_wohngeld_runter_wie_wirkt_sich_die_geplante_neuzuordnung_der_mietenstufen_im_wohngeld_auf_hamburg_aus)
 >
-> **Hinweis:** Die Antwort des Senats lag beim Abruf am 01.12.2026 nicht vor.
+> **Hinweis:** Die Antwort des Senats lag beim Abruf am 08.12.2026 nicht vor.
 
 ## Einleitung für die Fragen
 
