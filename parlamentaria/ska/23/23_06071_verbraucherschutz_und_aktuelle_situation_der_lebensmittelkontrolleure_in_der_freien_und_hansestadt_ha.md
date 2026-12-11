@@ -5,30 +5,28 @@ wahlperiode: 23
 id: 106044
 titel: "Verbraucherschutz und aktuelle Situation der Lebensmittelkontrolleure in der Freien und Hansestadt Hamburg (II)"
 datum_anfrage: "2026-11-24"
-datum_drucksache: "2026-11-24"
+datum_drucksache: "2026-12-01"
 urheber: ["Stefanie Blaschka"]
 fraktionen: ["CDU"]
-vorgang: null
-seiten: 2
+vorgang: 90178
+seiten: 3
 fragen: 4
 einzelfragen: 4
-antwortbloecke: 0
-beantwortet: false
-status: "unbeantwortet"
+antwortbloecke: 3
+beantwortet: true
+status: "beantwortet"
 zitierte_drucksachen: ["23/5183", "23/1347"]
 format_erkannt: true
 quelle: "https://www.buergerschaft-hh.de/parldok/dokument/106044"
 pdf: "https://www.buergerschaft-hh.de/parldok/dokument/106044/23_06071_verbraucherschutz_und_aktuelle_situation_der_lebensmittelkontrolleure_in_der_freien_und_hansestadt_hamburg_ii"
-abgerufen: "2026-12-04"
+abgerufen: "2026-12-11"
 generator: "ska_archiv 1.0"
 ---
 
 # Drs. 23/6071: Verbraucherschutz und aktuelle Situation der Lebensmittelkontrolleure in der Freien und Hansestadt Hamburg (II)
 
-> Schriftliche Kleine Anfrage der Abgeordneten Stefanie Blaschka (CDU) vom 24.11.26 und Antwort des Senats · Drucksache vom 24.11.2026  
+> Schriftliche Kleine Anfrage der Abgeordneten Stefanie Blaschka (CDU) vom 24.11.26 und Antwort des Senats · Drucksache vom 01.12.2026  
 > [ParlDok](https://www.buergerschaft-hh.de/parldok/dokument/106044) · [PDF](https://www.buergerschaft-hh.de/parldok/dokument/106044/23_06071_verbraucherschutz_und_aktuelle_situation_der_lebensmittelkontrolleure_in_der_freien_und_hansestadt_hamburg_ii)
->
-> **Hinweis:** Die Antwort des Senats lag beim Abruf am 04.12.2026 nicht vor.
 
 ## Einleitung für die Fragen
 
@@ -54,10 +52,76 @@ Nach welcher mathematischen Vorschrift hat der Senat die Wirkungsgrade in den Fr
 
 Sollten sich in den Berechnungsmethoden der zwei Drucksachen Unterschiede finden, was sind die Gründe für die unterschiedlichen Berechnungsmethoden? Wie sind die Unterschiede zu erklären?
 
+#### Antwort zu Fragen 1 und 2
+
+Bei dem Wirkungsgrad handelt es sich um ein landesspezifisches statistisches Element der Leistungsbewertung der Lebensmittelüberwachung in der Freien und Hansestadt Hamburg (FHH) insbesondere im haushaltsrechtlichen Sinne. Die Berechnung erfolgt aufgrund behördenübergreifender Absprachen der zuständigen Vollzugsbehörden in der FHH. Die Berechnung richtet sich grundsätzlich nach der folgenden Formel: „100 x Anzahl der durchgeführten Routinekontrollen/Sollzahl der Routinekontrollen, die sich aus den Risikobeurteilungen der Lebensmittelbetriebe gemäß AVV Rahmen-Überwachung – AVV Rüb* ergibt.“
+
+Da die Lebensmittelüberwachung aber nicht nur Routinekontrollen durchführt, sondern ein Teil der Arbeit auch Probennahmen, Verdachtskontrollen, Verbraucherbeschwerden, Audits, etc. beinhaltet, wird gemäß der oben genannten bezirksübergreifenden Absprachen in den SNH-Kennzahlen (Strategische Neuausrichtung des Haushaltswesens) von einer Zielerreichung bei 80 Prozent des Routinekontrollen-Solls ausgegangen. Entsprechend wurde dies auch in den in Frage 1 genannten Drucksachen dargestellt.
+
+\* Allgemeine Verwaltungsvorschrift über Grundsätze zur Durchführung der amtlichen Überwachung der Einhaltung der Vorschriften des Lebensmittelrechts, des Rechts der tierischen Nebenprodukte, des Weinrechts, des Futtermittelrechts und des Tabakrechts.
+
 ### Frage 3
 
 Wie viele planmäßige, gesetzlich vorgeschriebene Routinekontrollen in Lebensmittelbetrieben waren im Jahr 2025 sowie im ersten Halbjahr 2026 in den Bezirken erforderlich (= Soll) und wie viele wurden tatsächlich durchgeführt (= Ist)? Bitte nach Bezirken und für 2025 und das erste Halbjahr 2026 aufschlüsseln.
 
+#### Antwort zu Frage 3
+
+Unter dem Begriff „Soll“ sind die gemäß AVV Rahmenüberwachung – AVV-Rüb für die FHH vorgesehenen Plankontrollen in der Lebensmittelüberwachung aufgeführt. Die Vorgabe bezieht sich immer nur auf ein Gesamtjahr. Eine Aufschlüsselung pro Halbjahr ist deshalb nicht möglich.
+
+Tabelle 1
+
+2025 Soll Ist  
+Hamburg-Mitte 2.530 1.255  
+Altona 1.890 977  
+Eimsbüttel 1.437 1.154  
+Hamburg-Nord 1.969 1.689  
+Wandsbek 1.346 1.375  
+Bergedorf 622 230  
+Harburg 865 746  
+Gesamt 10.659 7.426
+
+Tabelle 2
+
+2026 1. Halbjahr Soll (bezogen auf das Gesamtjahr) Ist (1. Halbjahr)  
+Hamburg-Mitte 2.521 659  
+Altona 1.854 391  
+Eimsbüttel 1.162 462  
+Hamburg-Nord 1.840 1.110  
+Wandsbek 1.278 593  
+Bergedorf 628 46  
+Harburg 871 431  
+Gesamt 10.154 3.692
+
 ### Frage 4
 
 Wie hoch waren folglich die Wirkungsgrade bei den gesetzlich vorgeschriebenen Routinekontrollen in Lebensmittelbetrieben in den sieben Bezirken im Jahr 2025 sowie im ersten Halbjahr 2026 jeweils sowie in ganz Hamburg? Bitte Je Zeitraum nach Bezirken aufschlüsseln sowie für Hamburg gesamt angeben.
+
+#### Antwort zu Frage 4
+
+Bezieht man den Wirkungsgrad allein auf die Erfüllung der Routinekontrollen, dann erhält man rechnerisch folgende Werte:
+
+Tabelle 3
+
+Bezirk 2025 1.Halbjahr 2026  
+Hamburg-Mitte 50 % 26 %  
+Altona 52 % 21 %  
+Eimsbüttel 80 % 40 %  
+Hamburg-Nord 86 % 60 %  
+Wandsbek 102 % 46 %  
+Bergedorf 37 % 7 %  
+Harburg 86 % 49 %  
+Gesamt 70 % 36 %
+
+Unter Berücksichtigung der bezirksübergreifenden Absprache im Hinblick auf den Zielerreichungsgrad ergeben sich folgende Wirkungsgrade:
+
+Tabelle 4
+
+Bezirk 2025 1.Halbjahr 2026  
+Hamburg-Mitte 62 % 33 %  
+Altona 65 % 26 %  
+Eimsbüttel 100 % 50 %  
+Hamburg-Nord 107 % 75 %  
+Wandsbek 128 % 58 %  
+Bergedorf 46 % 9 %  
+Harburg 108 % 62 %  
+Gesamt 87 % 45 %
