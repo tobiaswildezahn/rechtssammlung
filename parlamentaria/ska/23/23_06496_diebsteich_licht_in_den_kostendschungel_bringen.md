@@ -19,7 +19,7 @@ zitierte_drucksachen: ["22/16815"]
 format_erkannt: true
 quelle: "https://www.buergerschaft-hh.de/parldok/dokument/106444"
 pdf: "https://www.buergerschaft-hh.de/parldok/dokument/106444/23_06496_diebsteich_licht_in_den_kostendschungel_bringen"
-abgerufen: "2026-12-08"
+abgerufen: "2026-12-15"
 generator: "ska_archiv 1.0"
 ---
 
@@ -28,7 +28,7 @@ generator: "ska_archiv 1.0"
 > Schriftliche Kleine Anfrage der Abgeordneten Heike Sudmann (Die Linke) vom 07.12.26 und Antwort des Senats · Drucksache vom 07.12.2026  
 > [ParlDok](https://www.buergerschaft-hh.de/parldok/dokument/106444) · [PDF](https://www.buergerschaft-hh.de/parldok/dokument/106444/23_06496_diebsteich_licht_in_den_kostendschungel_bringen)
 >
-> **Hinweis:** Die Antwort des Senats lag beim Abruf am 08.12.2026 nicht vor.
+> **Hinweis:** Die Antwort des Senats lag beim Abruf am 15.12.2026 nicht vor.
 
 ## Einleitung für die Fragen
 

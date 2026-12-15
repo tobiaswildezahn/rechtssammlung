@@ -19,7 +19,7 @@ zitierte_drucksachen: ["23/4735"]
 format_erkannt: true
 quelle: "https://www.buergerschaft-hh.de/parldok/dokument/106424"
 pdf: "https://www.buergerschaft-hh.de/parldok/dokument/106424/23_06488_fachkraefte_gewinnen_statt_verwalten_wie_schnell_und_leistungsfaehig_sind_hamburgs_aufenthaltsverfahren_tatsaechlich"
-abgerufen: "2026-12-08"
+abgerufen: "2026-12-15"
 generator: "ska_archiv 1.0"
 ---
 
@@ -28,7 +28,7 @@ generator: "ska_archiv 1.0"
 > Schriftliche Kleine Anfrage und Antwort des Senats · Drucksache vom 04.12.2026  
 > [ParlDok](https://www.buergerschaft-hh.de/parldok/dokument/106424) · [PDF](https://www.buergerschaft-hh.de/parldok/dokument/106424/23_06488_fachkraefte_gewinnen_statt_verwalten_wie_schnell_und_leistungsfaehig_sind_hamburgs_aufenthaltsverfahren_tatsaechlich)
 >
-> **Hinweis:** Die Antwort des Senats lag beim Abruf am 08.12.2026 nicht vor.
+> **Hinweis:** Die Antwort des Senats lag beim Abruf am 15.12.2026 nicht vor.
 
 ## Einleitung für die Fragen
 

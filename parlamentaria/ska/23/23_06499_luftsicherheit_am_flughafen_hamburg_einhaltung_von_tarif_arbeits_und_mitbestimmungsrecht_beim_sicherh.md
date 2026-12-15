@@ -19,7 +19,7 @@ zitierte_drucksachen: []
 format_erkannt: true
 quelle: "https://www.buergerschaft-hh.de/parldok/dokument/106447"
 pdf: "https://www.buergerschaft-hh.de/parldok/dokument/106447/23_06499_luftsicherheit_am_flughafen_hamburg_einhaltung_von_tarif_arbeits_und_mitbestimmungsrecht_beim_sicherheitsdienstleister_securitas"
-abgerufen: "2026-12-08"
+abgerufen: "2026-12-15"
 generator: "ska_archiv 1.0"
 ---
 
@@ -28,7 +28,7 @@ generator: "ska_archiv 1.0"
 > Schriftliche Kleine Anfrage des Abgeordneten Kay Jäger (Die Linke) vom 07.12.26 und Antwort des Senats · Drucksache vom 07.12.2026  
 > [ParlDok](https://www.buergerschaft-hh.de/parldok/dokument/106447) · [PDF](https://www.buergerschaft-hh.de/parldok/dokument/106447/23_06499_luftsicherheit_am_flughafen_hamburg_einhaltung_von_tarif_arbeits_und_mitbestimmungsrecht_beim_sicherheitsdienstleister_securitas)
 >
-> **Hinweis:** Die Antwort des Senats lag beim Abruf am 08.12.2026 nicht vor.
+> **Hinweis:** Die Antwort des Senats lag beim Abruf am 15.12.2026 nicht vor.
 
 ## Einleitung für die Fragen
 

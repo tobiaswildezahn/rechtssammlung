@@ -19,7 +19,7 @@ zitierte_drucksachen: ["23/5906"]
 format_erkannt: true
 quelle: "https://www.buergerschaft-hh.de/parldok/dokument/106449"
 pdf: "https://www.buergerschaft-hh.de/parldok/dokument/106449/23_06501_baustellen_in_wandsbek_xxi"
-abgerufen: "2026-12-08"
+abgerufen: "2026-12-15"
 generator: "ska_archiv 1.0"
 ---
 
@@ -28,7 +28,7 @@ generator: "ska_archiv 1.0"
 > Schriftliche Kleine Anfrage der Abgeordneten Sandro Kappe, Ralf Niedmers, Thilo Kleibauer, Christin Christ, Stefan Bereuter, Dennis Thering und Markus Kranig (CDU) vom 07.12.26 und Antwort des Senats · Drucksache vom 07.12.2026  
 > [ParlDok](https://www.buergerschaft-hh.de/parldok/dokument/106449) · [PDF](https://www.buergerschaft-hh.de/parldok/dokument/106449/23_06501_baustellen_in_wandsbek_xxi)
 >
-> **Hinweis:** Die Antwort des Senats lag beim Abruf am 08.12.2026 nicht vor.
+> **Hinweis:** Die Antwort des Senats lag beim Abruf am 15.12.2026 nicht vor.
 
 ## Einleitung für die Fragen
 

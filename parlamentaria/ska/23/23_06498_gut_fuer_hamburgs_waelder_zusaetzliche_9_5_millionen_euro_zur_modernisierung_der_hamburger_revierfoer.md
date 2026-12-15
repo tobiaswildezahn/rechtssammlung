@@ -19,7 +19,7 @@ zitierte_drucksachen: ["23/1467", "23/4169"]
 format_erkannt: true
 quelle: "https://www.buergerschaft-hh.de/parldok/dokument/106446"
 pdf: "https://www.buergerschaft-hh.de/parldok/dokument/106446/23_06498_gut_fuer_hamburgs_waelder_zusaetzliche_9_5_millionen_euro_zur_modernisierung_der_hamburger_revierfoerstereien_wie_sollen_die_mittel_verwendet_werden"
-abgerufen: "2026-12-08"
+abgerufen: "2026-12-15"
 generator: "ska_archiv 1.0"
 ---
 
@@ -28,7 +28,7 @@ generator: "ska_archiv 1.0"
 > Schriftliche Kleine Anfrage des Abgeordneten Marc Schemmel (SPD) vom 07.12.26 und Antwort des Senats · Drucksache vom 07.12.2026  
 > [ParlDok](https://www.buergerschaft-hh.de/parldok/dokument/106446) · [PDF](https://www.buergerschaft-hh.de/parldok/dokument/106446/23_06498_gut_fuer_hamburgs_waelder_zusaetzliche_9_5_millionen_euro_zur_modernisierung_der_hamburger_revierfoerstereien_wie_sollen_die_mittel_verwendet_werden)
 >
-> **Hinweis:** Die Antwort des Senats lag beim Abruf am 08.12.2026 nicht vor.
+> **Hinweis:** Die Antwort des Senats lag beim Abruf am 15.12.2026 nicht vor.
 
 ## Einleitung für die Fragen
 

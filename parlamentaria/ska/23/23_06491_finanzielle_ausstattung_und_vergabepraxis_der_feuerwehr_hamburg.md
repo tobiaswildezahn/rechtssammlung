@@ -19,7 +19,7 @@ zitierte_drucksachen: ["23/3256"]
 format_erkannt: true
 quelle: "https://www.buergerschaft-hh.de/parldok/dokument/106439"
 pdf: "https://www.buergerschaft-hh.de/parldok/dokument/106439/23_06491_finanzielle_ausstattung_und_vergabepraxis_der_feuerwehr_hamburg"
-abgerufen: "2026-12-08"
+abgerufen: "2026-12-15"
 generator: "ska_archiv 1.0"
 ---
 
@@ -28,7 +28,7 @@ generator: "ska_archiv 1.0"
 > Schriftliche Kleine Anfrage der Abgeordneten Dennis Gladiator und Stefan Bereuter (CDU) vom 07.12.26 und Antwort des Senats · Drucksache vom 07.12.2026  
 > [ParlDok](https://www.buergerschaft-hh.de/parldok/dokument/106439) · [PDF](https://www.buergerschaft-hh.de/parldok/dokument/106439/23_06491_finanzielle_ausstattung_und_vergabepraxis_der_feuerwehr_hamburg)
 >
-> **Hinweis:** Die Antwort des Senats lag beim Abruf am 08.12.2026 nicht vor.
+> **Hinweis:** Die Antwort des Senats lag beim Abruf am 15.12.2026 nicht vor.
 
 ## Einleitung für die Fragen
 

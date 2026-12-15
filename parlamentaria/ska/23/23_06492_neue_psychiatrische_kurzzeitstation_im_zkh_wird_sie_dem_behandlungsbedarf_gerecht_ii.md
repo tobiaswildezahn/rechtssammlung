@@ -19,7 +19,7 @@ zitierte_drucksachen: ["23/6098"]
 format_erkannt: true
 quelle: "https://www.buergerschaft-hh.de/parldok/dokument/106440"
 pdf: "https://www.buergerschaft-hh.de/parldok/dokument/106440/23_06492_neue_psychiatrische_kurzzeitstation_im_zkh_wird_sie_dem_behandlungsbedarf_gerecht_ii"
-abgerufen: "2026-12-08"
+abgerufen: "2026-12-15"
 generator: "ska_archiv 1.0"
 ---
 
@@ -28,7 +28,7 @@ generator: "ska_archiv 1.0"
 > Schriftliche Kleine Anfrage des Abgeordneten Richard Seelmaecker (CDU) vom 07.12.26 und Antwort des Senats · Drucksache vom 07.12.2026  
 > [ParlDok](https://www.buergerschaft-hh.de/parldok/dokument/106440) · [PDF](https://www.buergerschaft-hh.de/parldok/dokument/106440/23_06492_neue_psychiatrische_kurzzeitstation_im_zkh_wird_sie_dem_behandlungsbedarf_gerecht_ii)
 >
-> **Hinweis:** Die Antwort des Senats lag beim Abruf am 08.12.2026 nicht vor.
+> **Hinweis:** Die Antwort des Senats lag beim Abruf am 15.12.2026 nicht vor.
 
 ## Einleitung für die Fragen
 

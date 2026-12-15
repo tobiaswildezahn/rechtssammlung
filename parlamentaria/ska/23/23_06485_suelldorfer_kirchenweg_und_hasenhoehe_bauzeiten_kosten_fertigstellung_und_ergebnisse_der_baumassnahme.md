@@ -19,7 +19,7 @@ zitierte_drucksachen: ["22/1185", "22/10069", "22/12381", "23/5235"]
 format_erkannt: true
 quelle: "https://www.buergerschaft-hh.de/parldok/dokument/106421"
 pdf: "https://www.buergerschaft-hh.de/parldok/dokument/106421/23_06485_suelldorfer_kirchenweg_und_hasenhoehe_bauzeiten_kosten_fertigstellung_und_ergebnisse_der_baumassnahmen"
-abgerufen: "2026-12-08"
+abgerufen: "2026-12-15"
 generator: "ska_archiv 1.0"
 ---
 
@@ -28,7 +28,7 @@ generator: "ska_archiv 1.0"
 > Schriftliche Kleine Anfrage und Antwort des Senats · Drucksache vom 04.12.2026  
 > [ParlDok](https://www.buergerschaft-hh.de/parldok/dokument/106421) · [PDF](https://www.buergerschaft-hh.de/parldok/dokument/106421/23_06485_suelldorfer_kirchenweg_und_hasenhoehe_bauzeiten_kosten_fertigstellung_und_ergebnisse_der_baumassnahmen)
 >
-> **Hinweis:** Die Antwort des Senats lag beim Abruf am 08.12.2026 nicht vor.
+> **Hinweis:** Die Antwort des Senats lag beim Abruf am 15.12.2026 nicht vor.
 
 ## Einleitung für die Fragen
 

@@ -19,7 +19,7 @@ zitierte_drucksachen: ["23/4355", "20/11317", "23/5231", "20/13644", "20/14621",
 format_erkannt: true
 quelle: "https://www.buergerschaft-hh.de/parldok/dokument/106417"
 pdf: "https://www.buergerschaft-hh.de/parldok/dokument/106417/23_06472_atomtransporte_durch_hamburg_viii"
-abgerufen: "2026-12-08"
+abgerufen: "2026-12-15"
 generator: "ska_archiv 1.0"
 ---
 
@@ -28,7 +28,7 @@ generator: "ska_archiv 1.0"
 > Schriftliche Kleine Anfrage der Abgeordneten Stephan Jersch und Kay Jäger (Die Linke) vom 03.12.26 und Antwort des Senats · Drucksache vom 03.12.2026  
 > [ParlDok](https://www.buergerschaft-hh.de/parldok/dokument/106417) · [PDF](https://www.buergerschaft-hh.de/parldok/dokument/106417/23_06472_atomtransporte_durch_hamburg_viii)
 >
-> **Hinweis:** Die Antwort des Senats lag beim Abruf am 08.12.2026 nicht vor.
+> **Hinweis:** Die Antwort des Senats lag beim Abruf am 15.12.2026 nicht vor.
 
 ## Einleitung für die Fragen
 

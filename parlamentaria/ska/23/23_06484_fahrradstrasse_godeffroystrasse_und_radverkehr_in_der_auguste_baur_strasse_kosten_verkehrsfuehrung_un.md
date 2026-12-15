@@ -19,7 +19,7 @@ zitierte_drucksachen: []
 format_erkannt: true
 quelle: "https://www.buergerschaft-hh.de/parldok/dokument/106420"
 pdf: "https://www.buergerschaft-hh.de/parldok/dokument/106420/23_06484_fahrradstrasse_godeffroystrasse_und_radverkehr_in_der_auguste_baur_strasse_kosten_verkehrsfuehrung_und_auswirkungen_vor_ort"
-abgerufen: "2026-12-08"
+abgerufen: "2026-12-15"
 generator: "ska_archiv 1.0"
 ---
 
@@ -28,7 +28,7 @@ generator: "ska_archiv 1.0"
 > Schriftliche Kleine Anfrage und Antwort des Senats · Drucksache vom 04.12.2026  
 > [ParlDok](https://www.buergerschaft-hh.de/parldok/dokument/106420) · [PDF](https://www.buergerschaft-hh.de/parldok/dokument/106420/23_06484_fahrradstrasse_godeffroystrasse_und_radverkehr_in_der_auguste_baur_strasse_kosten_verkehrsfuehrung_und_auswirkungen_vor_ort)
 >
-> **Hinweis:** Die Antwort des Senats lag beim Abruf am 08.12.2026 nicht vor.
+> **Hinweis:** Die Antwort des Senats lag beim Abruf am 15.12.2026 nicht vor.
 
 ## Einleitung für die Fragen
 

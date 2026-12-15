@@ -19,7 +19,7 @@ zitierte_drucksachen: []
 format_erkannt: true
 quelle: "https://www.buergerschaft-hh.de/parldok/dokument/106414"
 pdf: "https://www.buergerschaft-hh.de/parldok/dokument/106414/23_06469_auswirkungen_der_privatisierungsermaechtigung_im_referentenentwurf_zum_zweiten_gesetz_zur_aenderung_des_gesetzes_ueber_das_hafenlotswesen_hafenlotsg_e"
-abgerufen: "2026-12-08"
+abgerufen: "2026-12-15"
 generator: "ska_archiv 1.0"
 ---
 
@@ -28,7 +28,7 @@ generator: "ska_archiv 1.0"
 > Schriftliche Kleine Anfrage des Abgeordneten Kay Jäger (Die Linke) vom 03.12.26 und Antwort des Senats · Drucksache vom 03.12.2026  
 > [ParlDok](https://www.buergerschaft-hh.de/parldok/dokument/106414) · [PDF](https://www.buergerschaft-hh.de/parldok/dokument/106414/23_06469_auswirkungen_der_privatisierungsermaechtigung_im_referentenentwurf_zum_zweiten_gesetz_zur_aenderung_des_gesetzes_ueber_das_hafenlotswesen_hafenlotsg_e)
 >
-> **Hinweis:** Die Antwort des Senats lag beim Abruf am 08.12.2026 nicht vor.
+> **Hinweis:** Die Antwort des Senats lag beim Abruf am 15.12.2026 nicht vor.
 
 ## Einleitung für die Fragen
 
