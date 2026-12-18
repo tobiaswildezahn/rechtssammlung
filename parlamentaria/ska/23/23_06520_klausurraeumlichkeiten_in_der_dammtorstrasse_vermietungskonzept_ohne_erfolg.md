@@ -19,7 +19,7 @@ zitierte_drucksachen: ["23/1165", "23/6127"]
 format_erkannt: true
 quelle: "https://www.buergerschaft-hh.de/parldok/dokument/106477"
 pdf: "https://www.buergerschaft-hh.de/parldok/dokument/106477/23_06520_klausurraeumlichkeiten_in_der_dammtorstrasse_vermietungskonzept_ohne_erfolg"
-abgerufen: "2026-12-11"
+abgerufen: "2026-12-18"
 generator: "ska_archiv 1.0"
 ---
 
@@ -28,7 +28,7 @@ generator: "ska_archiv 1.0"
 > Schriftliche Kleine Anfrage der Abgeordneten Richard Seelmaecker und Anna-Elisabeth von Treuenfels- Frowein (CDU) vom 09.12.26 und Antwort des Senats · Drucksache vom 09.12.2026  
 > [ParlDok](https://www.buergerschaft-hh.de/parldok/dokument/106477) · [PDF](https://www.buergerschaft-hh.de/parldok/dokument/106477/23_06520_klausurraeumlichkeiten_in_der_dammtorstrasse_vermietungskonzept_ohne_erfolg)
 >
-> **Hinweis:** Die Antwort des Senats lag beim Abruf am 11.12.2026 nicht vor.
+> **Hinweis:** Die Antwort des Senats lag beim Abruf am 18.12.2026 nicht vor.
 
 ## Einleitung für die Fragen
 

@@ -19,7 +19,7 @@ zitierte_drucksachen: ["22/4074", "23/4348"]
 format_erkannt: true
 quelle: "https://www.buergerschaft-hh.de/parldok/dokument/106473"
 pdf: "https://www.buergerschaft-hh.de/parldok/dokument/106473/23_06519_und_wieder_nagt_ein_winter_an_der_schiller_oper_wann_wird_das_denkmal_endlich_gesichert"
-abgerufen: "2026-12-11"
+abgerufen: "2026-12-18"
 generator: "ska_archiv 1.0"
 ---
 
@@ -28,7 +28,7 @@ generator: "ska_archiv 1.0"
 > Schriftliche Kleine Anfrage des Abgeordneten Marco Hosemann (Die Linke) vom 08.12.26 und Antwort des Senats · Drucksache vom 08.12.2026  
 > [ParlDok](https://www.buergerschaft-hh.de/parldok/dokument/106473) · [PDF](https://www.buergerschaft-hh.de/parldok/dokument/106473/23_06519_und_wieder_nagt_ein_winter_an_der_schiller_oper_wann_wird_das_denkmal_endlich_gesichert)
 >
-> **Hinweis:** Die Antwort des Senats lag beim Abruf am 11.12.2026 nicht vor.
+> **Hinweis:** Die Antwort des Senats lag beim Abruf am 18.12.2026 nicht vor.
 
 ## Einleitung für die Fragen
 

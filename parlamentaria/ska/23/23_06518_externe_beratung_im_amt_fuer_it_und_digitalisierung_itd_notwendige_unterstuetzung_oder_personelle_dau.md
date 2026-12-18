@@ -19,7 +19,7 @@ zitierte_drucksachen: []
 format_erkannt: true
 quelle: "https://www.buergerschaft-hh.de/parldok/dokument/106472"
 pdf: "https://www.buergerschaft-hh.de/parldok/dokument/106472/23_06518_externe_beratung_im_amt_fuer_it_und_digitalisierung_itd_notwendige_unterstuetzung_oder_personelle_dauerloesung_in_ueberdimensioniertem_umfang"
-abgerufen: "2026-12-11"
+abgerufen: "2026-12-18"
 generator: "ska_archiv 1.0"
 ---
 
@@ -28,7 +28,7 @@ generator: "ska_archiv 1.0"
 > Schriftliche Kleine Anfrage des Abgeordneten Sascha Greshake (CDU) vom 08.12.26 und Antwort des Senats · Drucksache vom 08.12.2026  
 > [ParlDok](https://www.buergerschaft-hh.de/parldok/dokument/106472) · [PDF](https://www.buergerschaft-hh.de/parldok/dokument/106472/23_06518_externe_beratung_im_amt_fuer_it_und_digitalisierung_itd_notwendige_unterstuetzung_oder_personelle_dauerloesung_in_ueberdimensioniertem_umfang)
 >
-> **Hinweis:** Die Antwort des Senats lag beim Abruf am 11.12.2026 nicht vor.
+> **Hinweis:** Die Antwort des Senats lag beim Abruf am 18.12.2026 nicht vor.
 
 ## Einleitung für die Fragen
 

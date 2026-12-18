@@ -5,30 +5,28 @@ wahlperiode: 23
 id: 106432
 titel: "Sicherheit für alle – E-Scooter sinnvoll regeln und in eine moderne Mobilitätsstadt Hamburg integrieren"
 datum_anfrage: "2026-12-02"
-datum_drucksache: "2026-12-02"
+datum_drucksache: "2026-12-08"
 urheber: ["Dr. Joachim Körner"]
 fraktionen: ["AfD"]
-vorgang: null
+vorgang: 90274
 seiten: 2
 fragen: 5
 einzelfragen: 8
-antwortbloecke: 0
-beantwortet: false
-status: "unbeantwortet"
-zitierte_drucksachen: ["22/5634", "22/6529", "22/13965", "22/14109"]
+antwortbloecke: 4
+beantwortet: true
+status: "beantwortet"
+zitierte_drucksachen: ["22/5634", "22/6529", "22/13965", "22/14109", "23/5106", "23/3420", "23/3549", "23/3232"]
 format_erkannt: true
 quelle: "https://www.buergerschaft-hh.de/parldok/dokument/106432"
 pdf: "https://www.buergerschaft-hh.de/parldok/dokument/106432/23_06460_sicherheit_fuer_alle_e_scooter_sinnvoll_regeln_und_in_eine_moderne_mobilitaetsstadt_hamburg_integrieren"
-abgerufen: "2026-12-08"
+abgerufen: "2026-12-18"
 generator: "ska_archiv 1.0"
 ---
 
 # Drs. 23/6460: Sicherheit für alle – E-Scooter sinnvoll regeln und in eine moderne Mobilitätsstadt Hamburg integrieren
 
-> Schriftliche Kleine Anfrage des Abgeordneten Dr. Joachim Körner (AfD) vom 02.12.26 und Antwort des Senats · Drucksache vom 02.12.2026  
+> Schriftliche Kleine Anfrage des Abgeordneten Dr. Joachim Körner (AfD) vom 02.12.26 und Antwort des Senats · Drucksache vom 08.12.2026  
 > [ParlDok](https://www.buergerschaft-hh.de/parldok/dokument/106432) · [PDF](https://www.buergerschaft-hh.de/parldok/dokument/106432/23_06460_sicherheit_fuer_alle_e_scooter_sinnvoll_regeln_und_in_eine_moderne_mobilitaetsstadt_hamburg_integrieren)
->
-> **Hinweis:** Die Antwort des Senats lag beim Abruf am 08.12.2026 nicht vor.
 
 ## Einleitung für die Fragen
 
@@ -50,9 +48,21 @@ Vor diesem Hintergrund frage ich den Senat:
 
 Welche konkreten Verbesserungen wurden seit den bisherigen parlamentarischen Initiativen, insbesondere seit Drs. 22/6529, beim Schutz älterer Menschen sowie von Menschen mit Behinderungen umgesetzt? Welche Ergebnisse wurden dabei erzielt?
 
+#### Antwort zu Frage 1
+
+Siehe Drs. 23/5106 und 23/3420.
+
 ### Frage 2
 
 Wie viele digitale und baulich gekennzeichnete E-Scooter-Abstellflächen gibt es derzeit in Hamburg, wie verteilen sich diese auf die Bezirke und welche weiteren Flächen sind geplant?
+
+#### Antwort zu Frage 2
+
+An ausgewählten Haltestellen existieren derzeit insgesamt 320 digitale Abstellflächen.
+
+In Harburg sind 29 bauliche Abstellflächen umgesetzt worden. Zudem werden weitere fünf digitale Abstellflächen eingerichtet. Weitere bauliche Abstellflächen auf St. Pauli und in St. Georg werden bis März 2027 umgesetzt. In der Innenstadt werden ebenfalls zusätzliche digitale Abstellflächen ergänzt.
+
+Im Übrigen siehe Drs. 23/5106, 23/3549 sowie 23/3232.
 
 ### Frage 3
 
@@ -62,8 +72,16 @@ Welche technischen Möglichkeiten nutzt oder prüft der Senat, um GPS-gestützte
 
 Welche verbindlichen Pflichten und Reaktionszeiten gelten für die Verleihunternehmen bei falsch abgestellten oder verkehrsbehindernden Fahrzeugen, wie werden diese kontrolliert und welche Sanktionen wurden bei Verstößen verhängt?
 
+#### Antwort zu Fragen 3 und 4
+
+Die Genauigkeit der GPS-Ortung ist in der Regel ausreichend für die Steuerung von Parkverbotszonen. Abstellflächen sind immer mit Parkverbotszonen kombiniert. In beengten Situationen ist die Genauigkeit zur Festlegung von Abstellflächen nicht immer ausreichend. Dort sind bauliche Abstellflächen im Vorteil. Im Übrigen siehe Drs. 23/5106 und 23/3420.
+
 ### Frage 5
 
 Ist der Senat bereit, gemeinsam mit dem Landes-Seniorenbeirat, den Behindertenverbänden, den Verleihunternehmen und Nutzervertretungen ein sechsmonatiges Modellprojekt für intelligente, sichere und barrierefreie E-Scooter-Abstellstationen in ausgewählten Hamburger Stadtteilen durchzuführen?
 
 Falls nein, aus welchen Gründen?
+
+#### Antwort zu Frage 5
+
+Für die Einführung von Abstellflächen bedarf es keines weiteren Modellprojekts. Vielmehr bedarf es einer Ausweitung an baulichen Abstellflächen. Digitale Abstellflächen stellen darüber hinaus eine kostengünstige und schnelle Möglichkeit dar, um das Abstellverhalten zu ordnen. Grundsätzlich gilt, dass digitale und bauliche Abstellflächen einem inklusiven Ansatz folgen und den Nutzungsanforderungen aller Verkehrsteilnehmer:innen entsprechen müssen.
