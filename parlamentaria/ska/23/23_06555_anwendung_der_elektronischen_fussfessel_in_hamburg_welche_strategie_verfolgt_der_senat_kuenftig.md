@@ -19,7 +19,7 @@ zitierte_drucksachen: ["22/15443", "23/382", "23/4899", "23/3904", "23/4994", "2
 format_erkannt: true
 quelle: "https://www.buergerschaft-hh.de/parldok/dokument/106510"
 pdf: "https://www.buergerschaft-hh.de/parldok/dokument/106510/23_06555_anwendung_der_elektronischen_fussfessel_in_hamburg_welche_strategie_verfolgt_der_senat_kuenftig"
-abgerufen: "2026-12-15"
+abgerufen: "2026-12-22"
 generator: "ska_archiv 1.0"
 ---
 
@@ -28,7 +28,7 @@ generator: "ska_archiv 1.0"
 > Schriftliche Kleine Anfrage der Abgeordneten Dennis Gladiator und Richard Seelmaecker (CDU) vom 14.12.26 und Antwort des Senats · Drucksache vom 14.12.2026  
 > [ParlDok](https://www.buergerschaft-hh.de/parldok/dokument/106510) · [PDF](https://www.buergerschaft-hh.de/parldok/dokument/106510/23_06555_anwendung_der_elektronischen_fussfessel_in_hamburg_welche_strategie_verfolgt_der_senat_kuenftig)
 >
-> **Hinweis:** Die Antwort des Senats lag beim Abruf am 15.12.2026 nicht vor.
+> **Hinweis:** Die Antwort des Senats lag beim Abruf am 22.12.2026 nicht vor.
 
 ## Einleitung für die Fragen
 

@@ -19,7 +19,7 @@ zitierte_drucksachen: ["23/6069"]
 format_erkannt: true
 quelle: "https://www.buergerschaft-hh.de/parldok/dokument/106484"
 pdf: "https://www.buergerschaft-hh.de/parldok/dokument/106484/23_06528_durchsuchungen_und_sicherstellungen_im_juristischen_pruefungsverfahren_was_plant_der_senat_mit_24_absatz_5_bis_7_hmbjag_e"
-abgerufen: "2026-12-15"
+abgerufen: "2026-12-22"
 generator: "ska_archiv 1.0"
 ---
 
@@ -28,7 +28,7 @@ generator: "ska_archiv 1.0"
 > Schriftliche Kleine Anfrage der Abgeordneten Dr. Sabine Ritter (Die Linke) vom 10.12.26 und Antwort des Senats · Drucksache vom 10.12.2026  
 > [ParlDok](https://www.buergerschaft-hh.de/parldok/dokument/106484) · [PDF](https://www.buergerschaft-hh.de/parldok/dokument/106484/23_06528_durchsuchungen_und_sicherstellungen_im_juristischen_pruefungsverfahren_was_plant_der_senat_mit_24_absatz_5_bis_7_hmbjag_e)
 >
-> **Hinweis:** Die Antwort des Senats lag beim Abruf am 15.12.2026 nicht vor.
+> **Hinweis:** Die Antwort des Senats lag beim Abruf am 22.12.2026 nicht vor.
 
 ## Einleitung für die Fragen
 

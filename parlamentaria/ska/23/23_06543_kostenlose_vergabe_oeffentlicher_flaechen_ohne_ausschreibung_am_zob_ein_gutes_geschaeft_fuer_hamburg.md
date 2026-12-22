@@ -19,7 +19,7 @@ zitierte_drucksachen: []
 format_erkannt: true
 quelle: "https://www.buergerschaft-hh.de/parldok/dokument/106499"
 pdf: "https://www.buergerschaft-hh.de/parldok/dokument/106499/23_06543_kostenlose_vergabe_oeffentlicher_flaechen_ohne_ausschreibung_am_zob_ein_gutes_geschaeft_fuer_hamburg"
-abgerufen: "2026-12-15"
+abgerufen: "2026-12-22"
 generator: "ska_archiv 1.0"
 ---
 
@@ -28,7 +28,7 @@ generator: "ska_archiv 1.0"
 > Schriftliche Kleine Anfrage der Abgeordneten Thilo Kleibauer und Prof. Dr. Michael Becken (CDU) vom 11.12.26 und Antwort des Senats · Drucksache vom 11.12.2026  
 > [ParlDok](https://www.buergerschaft-hh.de/parldok/dokument/106499) · [PDF](https://www.buergerschaft-hh.de/parldok/dokument/106499/23_06543_kostenlose_vergabe_oeffentlicher_flaechen_ohne_ausschreibung_am_zob_ein_gutes_geschaeft_fuer_hamburg)
 >
-> **Hinweis:** Die Antwort des Senats lag beim Abruf am 15.12.2026 nicht vor.
+> **Hinweis:** Die Antwort des Senats lag beim Abruf am 22.12.2026 nicht vor.
 
 ## Einleitung für die Fragen
 

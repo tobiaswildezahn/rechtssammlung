@@ -19,7 +19,7 @@ zitierte_drucksachen: ["22/2857"]
 format_erkannt: true
 quelle: "https://www.buergerschaft-hh.de/parldok/dokument/106508"
 pdf: "https://www.buergerschaft-hh.de/parldok/dokument/106508/23_06553_oeffentliche_beleuchtung_in_der_dunklen_jahreszeit_tappen_die_harburgerinnen_und_harburger_im_dunkeln_oder_ist_rot_gruen_ein_licht_aufgegangen"
-abgerufen: "2026-12-15"
+abgerufen: "2026-12-22"
 generator: "ska_archiv 1.0"
 ---
 
@@ -28,7 +28,7 @@ generator: "ska_archiv 1.0"
 > Schriftliche Kleine Anfrage des Abgeordneten André Trepoll (CDU) vom 14.12.26 und Antwort des Senats · Drucksache vom 14.12.2026  
 > [ParlDok](https://www.buergerschaft-hh.de/parldok/dokument/106508) · [PDF](https://www.buergerschaft-hh.de/parldok/dokument/106508/23_06553_oeffentliche_beleuchtung_in_der_dunklen_jahreszeit_tappen_die_harburgerinnen_und_harburger_im_dunkeln_oder_ist_rot_gruen_ein_licht_aufgegangen)
 >
-> **Hinweis:** Die Antwort des Senats lag beim Abruf am 15.12.2026 nicht vor.
+> **Hinweis:** Die Antwort des Senats lag beim Abruf am 22.12.2026 nicht vor.
 
 ## Einleitung für die Fragen
 

@@ -19,7 +19,7 @@ zitierte_drucksachen: ["23/4121", "23/5321"]
 format_erkannt: true
 quelle: "https://www.buergerschaft-hh.de/parldok/dokument/106480"
 pdf: "https://www.buergerschaft-hh.de/parldok/dokument/106480/23_06524_tierschutz_in_hamburg_wie_bewertet_der_senat_die_lage_und_wo_sieht_er_handlungsbedarf"
-abgerufen: "2026-12-15"
+abgerufen: "2026-12-22"
 generator: "ska_archiv 1.0"
 ---
 
@@ -28,7 +28,7 @@ generator: "ska_archiv 1.0"
 > Schriftliche Kleine Anfrage des Abgeordneten Sandro Kappe (CDU) vom 10.12.26 und Antwort des Senats · Drucksache vom 10.12.2026  
 > [ParlDok](https://www.buergerschaft-hh.de/parldok/dokument/106480) · [PDF](https://www.buergerschaft-hh.de/parldok/dokument/106480/23_06524_tierschutz_in_hamburg_wie_bewertet_der_senat_die_lage_und_wo_sieht_er_handlungsbedarf)
 >
-> **Hinweis:** Die Antwort des Senats lag beim Abruf am 15.12.2026 nicht vor.
+> **Hinweis:** Die Antwort des Senats lag beim Abruf am 22.12.2026 nicht vor.
 
 ## Einleitung für die Fragen
 

@@ -19,7 +19,7 @@ zitierte_drucksachen: []
 format_erkannt: true
 quelle: "https://www.buergerschaft-hh.de/parldok/dokument/106509"
 pdf: "https://www.buergerschaft-hh.de/parldok/dokument/106509/23_06554_antisemitismus_an_hamburgs_hochschulen_welche_strafanzeigen_gespraechsergebnisse_und_rechtlichen_konsequenzen_gibt_es"
-abgerufen: "2026-12-15"
+abgerufen: "2026-12-22"
 generator: "ska_archiv 1.0"
 ---
 
@@ -28,7 +28,7 @@ generator: "ska_archiv 1.0"
 > Schriftliche Kleine Anfrage der Abgeordneten Anna-Elisabeth von Treuenfels-Frowein (CDU) vom 14.12.26 und Antwort des Senats · Drucksache vom 14.12.2026  
 > [ParlDok](https://www.buergerschaft-hh.de/parldok/dokument/106509) · [PDF](https://www.buergerschaft-hh.de/parldok/dokument/106509/23_06554_antisemitismus_an_hamburgs_hochschulen_welche_strafanzeigen_gespraechsergebnisse_und_rechtlichen_konsequenzen_gibt_es)
 >
-> **Hinweis:** Die Antwort des Senats lag beim Abruf am 15.12.2026 nicht vor.
+> **Hinweis:** Die Antwort des Senats lag beim Abruf am 22.12.2026 nicht vor.
 
 ## Einleitung für die Fragen
 

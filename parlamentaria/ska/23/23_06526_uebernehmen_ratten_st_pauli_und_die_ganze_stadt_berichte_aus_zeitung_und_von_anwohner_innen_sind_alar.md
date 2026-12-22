@@ -19,7 +19,7 @@ zitierte_drucksachen: []
 format_erkannt: true
 quelle: "https://www.buergerschaft-hh.de/parldok/dokument/106482"
 pdf: "https://www.buergerschaft-hh.de/parldok/dokument/106482/23_06526_uebernehmen_ratten_st_pauli_und_die_ganze_stadt_berichte_aus_zeitung_und_von_anwohner_innen_sind_alarmierend"
-abgerufen: "2026-12-15"
+abgerufen: "2026-12-22"
 generator: "ska_archiv 1.0"
 ---
 
@@ -28,7 +28,7 @@ generator: "ska_archiv 1.0"
 > Schriftliche Kleine Anfrage der Abgeordneten Heike Sudmann (Die Linke) vom 10.12.26 und Antwort des Senats · Drucksache vom 10.12.2026  
 > [ParlDok](https://www.buergerschaft-hh.de/parldok/dokument/106482) · [PDF](https://www.buergerschaft-hh.de/parldok/dokument/106482/23_06526_uebernehmen_ratten_st_pauli_und_die_ganze_stadt_berichte_aus_zeitung_und_von_anwohner_innen_sind_alarmierend)
 >
-> **Hinweis:** Die Antwort des Senats lag beim Abruf am 15.12.2026 nicht vor.
+> **Hinweis:** Die Antwort des Senats lag beim Abruf am 22.12.2026 nicht vor.
 
 ## Einleitung für die Fragen
 

@@ -19,7 +19,7 @@ zitierte_drucksachen: ["23/6155"]
 format_erkannt: true
 quelle: "https://www.buergerschaft-hh.de/parldok/dokument/106498"
 pdf: "https://www.buergerschaft-hh.de/parldok/dokument/106498/23_06542_demokratie_staerken_extremismus_bekaempfen_wie_reagiert_der_senat_mit_seiner_praeventionsarbeit_im_bereich_der_vorbeugung_und_bekaempfung_von_religioe"
-abgerufen: "2026-12-15"
+abgerufen: "2026-12-22"
 generator: "ska_archiv 1.0"
 ---
 
@@ -28,7 +28,7 @@ generator: "ska_archiv 1.0"
 > Schriftliche Kleine Anfrage des Abgeordneten Andreas Grutzeck (CDU) vom 11.12.26 und Antwort des Senats · Drucksache vom 11.12.2026  
 > [ParlDok](https://www.buergerschaft-hh.de/parldok/dokument/106498) · [PDF](https://www.buergerschaft-hh.de/parldok/dokument/106498/23_06542_demokratie_staerken_extremismus_bekaempfen_wie_reagiert_der_senat_mit_seiner_praeventionsarbeit_im_bereich_der_vorbeugung_und_bekaempfung_von_religioe)
 >
-> **Hinweis:** Die Antwort des Senats lag beim Abruf am 15.12.2026 nicht vor.
+> **Hinweis:** Die Antwort des Senats lag beim Abruf am 22.12.2026 nicht vor.
 
 ## Einleitung für die Fragen
 

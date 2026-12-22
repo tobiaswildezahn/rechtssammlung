@@ -19,7 +19,7 @@ zitierte_drucksachen: ["23/6059"]
 format_erkannt: true
 quelle: "https://www.buergerschaft-hh.de/parldok/dokument/106479"
 pdf: "https://www.buergerschaft-hh.de/parldok/dokument/106479/23_06522_vera_ii_was_wusste_hamburg_wasser_bei_der_fortfuehrungsentscheidung_welche_angaben_hat_der_senat_ueberprueft_und_wer_traegt_die_kosten_einer_strafvert"
-abgerufen: "2026-12-15"
+abgerufen: "2026-12-22"
 generator: "ska_archiv 1.0"
 ---
 
@@ -28,7 +28,7 @@ generator: "ska_archiv 1.0"
 > Schriftliche Kleine Anfrage des Abgeordneten Sandro Kappe (CDU) vom 10.12.26 und Antwort des Senats · Drucksache vom 10.12.2026  
 > [ParlDok](https://www.buergerschaft-hh.de/parldok/dokument/106479) · [PDF](https://www.buergerschaft-hh.de/parldok/dokument/106479/23_06522_vera_ii_was_wusste_hamburg_wasser_bei_der_fortfuehrungsentscheidung_welche_angaben_hat_der_senat_ueberprueft_und_wer_traegt_die_kosten_einer_strafvert)
 >
-> **Hinweis:** Die Antwort des Senats lag beim Abruf am 15.12.2026 nicht vor.
+> **Hinweis:** Die Antwort des Senats lag beim Abruf am 22.12.2026 nicht vor.
 
 ## Einleitung für die Fragen
 

@@ -19,7 +19,7 @@ zitierte_drucksachen: ["23/4823"]
 format_erkannt: true
 quelle: "https://www.buergerschaft-hh.de/parldok/dokument/106506"
 pdf: "https://www.buergerschaft-hh.de/parldok/dokument/106506/23_06551_mitwirkungsrechte_der_kammern_und_des_landesschulbeirats_wie_setzt_die_schulbehoerde_die_gesetzlichen_beteiligungs_und_beratungsrechte_um"
-abgerufen: "2026-12-15"
+abgerufen: "2026-12-22"
 generator: "ska_archiv 1.0"
 ---
 
@@ -28,7 +28,7 @@ generator: "ska_archiv 1.0"
 > Schriftliche Kleine Anfrage der Abgeordneten Antje Müller-Möller und Birgit Stöver (CDU) vom 14.12.26 und Antwort des Senats · Drucksache vom 14.12.2026  
 > [ParlDok](https://www.buergerschaft-hh.de/parldok/dokument/106506) · [PDF](https://www.buergerschaft-hh.de/parldok/dokument/106506/23_06551_mitwirkungsrechte_der_kammern_und_des_landesschulbeirats_wie_setzt_die_schulbehoerde_die_gesetzlichen_beteiligungs_und_beratungsrechte_um)
 >
-> **Hinweis:** Die Antwort des Senats lag beim Abruf am 15.12.2026 nicht vor.
+> **Hinweis:** Die Antwort des Senats lag beim Abruf am 22.12.2026 nicht vor.
 
 ## Einleitung für die Fragen
 

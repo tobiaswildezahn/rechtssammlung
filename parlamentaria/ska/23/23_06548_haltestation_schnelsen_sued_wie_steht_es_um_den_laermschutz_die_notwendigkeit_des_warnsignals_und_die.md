@@ -19,7 +19,7 @@ zitierte_drucksachen: ["23/3825", "22/13992"]
 format_erkannt: true
 quelle: "https://www.buergerschaft-hh.de/parldok/dokument/106504"
 pdf: "https://www.buergerschaft-hh.de/parldok/dokument/106504/23_06548_haltestation_schnelsen_sued_wie_steht_es_um_den_laermschutz_die_notwendigkeit_des_warnsignals_und_die_oeffnung_des_noerdlichen_zugangs"
-abgerufen: "2026-12-15"
+abgerufen: "2026-12-22"
 generator: "ska_archiv 1.0"
 ---
 
@@ -28,7 +28,7 @@ generator: "ska_archiv 1.0"
 > Schriftliche Kleine Anfrage der Abgeordneten Silke Seif (CDU) vom 14.12.26 und Antwort des Senats · Drucksache vom 14.12.2026  
 > [ParlDok](https://www.buergerschaft-hh.de/parldok/dokument/106504) · [PDF](https://www.buergerschaft-hh.de/parldok/dokument/106504/23_06548_haltestation_schnelsen_sued_wie_steht_es_um_den_laermschutz_die_notwendigkeit_des_warnsignals_und_die_oeffnung_des_noerdlichen_zugangs)
 >
-> **Hinweis:** Die Antwort des Senats lag beim Abruf am 15.12.2026 nicht vor.
+> **Hinweis:** Die Antwort des Senats lag beim Abruf am 22.12.2026 nicht vor.
 
 ## Einleitung für die Fragen
 

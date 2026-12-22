@@ -19,7 +19,7 @@ zitierte_drucksachen: []
 format_erkannt: true
 quelle: "https://www.buergerschaft-hh.de/parldok/dokument/106503"
 pdf: "https://www.buergerschaft-hh.de/parldok/dokument/106503/23_06547_wurde_das_seit_september_2024_in_hamburg_kursierende_hib_ausbruchgeschehen_in_der_drogen_und_obdachlosenszene_immer_noch_nicht_gestoppt"
-abgerufen: "2026-12-15"
+abgerufen: "2026-12-22"
 generator: "ska_archiv 1.0"
 ---
 
@@ -28,7 +28,7 @@ generator: "ska_archiv 1.0"
 > Schriftliche Kleine Anfrage des Abgeordneten Andreas Grutzeck (CDU) vom 14.12.26 und Antwort des Senats · Drucksache vom 14.12.2026  
 > [ParlDok](https://www.buergerschaft-hh.de/parldok/dokument/106503) · [PDF](https://www.buergerschaft-hh.de/parldok/dokument/106503/23_06547_wurde_das_seit_september_2024_in_hamburg_kursierende_hib_ausbruchgeschehen_in_der_drogen_und_obdachlosenszene_immer_noch_nicht_gestoppt)
 >
-> **Hinweis:** Die Antwort des Senats lag beim Abruf am 15.12.2026 nicht vor.
+> **Hinweis:** Die Antwort des Senats lag beim Abruf am 22.12.2026 nicht vor.
 
 ## Einleitung für die Fragen
 

@@ -19,7 +19,7 @@ zitierte_drucksachen: []
 format_erkannt: true
 quelle: "https://www.buergerschaft-hh.de/parldok/dokument/106505"
 pdf: "https://www.buergerschaft-hh.de/parldok/dokument/106505/23_06550_baustelle_rodigallee_erreichbarkeit_und_wirtschaftliche_existenz_der_oertlichen_gewerbebetriebe_sichern"
-abgerufen: "2026-12-15"
+abgerufen: "2026-12-22"
 generator: "ska_archiv 1.0"
 ---
 
@@ -28,7 +28,7 @@ generator: "ska_archiv 1.0"
 > Schriftliche Kleine Anfrage des Abgeordneten Ralf Niedmers (CDU) vom 14.12.26 und Antwort des Senats · Drucksache vom 14.12.2026  
 > [ParlDok](https://www.buergerschaft-hh.de/parldok/dokument/106505) · [PDF](https://www.buergerschaft-hh.de/parldok/dokument/106505/23_06550_baustelle_rodigallee_erreichbarkeit_und_wirtschaftliche_existenz_der_oertlichen_gewerbebetriebe_sichern)
 >
-> **Hinweis:** Die Antwort des Senats lag beim Abruf am 15.12.2026 nicht vor.
+> **Hinweis:** Die Antwort des Senats lag beim Abruf am 22.12.2026 nicht vor.
 
 ## Einleitung für die Fragen
 

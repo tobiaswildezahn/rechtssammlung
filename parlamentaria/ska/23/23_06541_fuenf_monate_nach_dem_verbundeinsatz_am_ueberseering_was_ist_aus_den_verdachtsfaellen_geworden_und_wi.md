@@ -19,7 +19,7 @@ zitierte_drucksachen: ["23/4600", "23/4693"]
 format_erkannt: true
 quelle: "https://www.buergerschaft-hh.de/parldok/dokument/106497"
 pdf: "https://www.buergerschaft-hh.de/parldok/dokument/106497/23_06541_fuenf_monate_nach_dem_verbundeinsatz_am_ueberseering_was_ist_aus_den_verdachtsfaellen_geworden_und_wie_geht_es_mit_der_unterkunft_2027_weiter"
-abgerufen: "2026-12-15"
+abgerufen: "2026-12-22"
 generator: "ska_archiv 1.0"
 ---
 
@@ -28,7 +28,7 @@ generator: "ska_archiv 1.0"
 > Schriftliche Kleine Anfrage der Abgeordneten Dr. Antonia-Katharina Goldner (CDU) vom 11.12.26 und Antwort des Senats · Drucksache vom 11.12.2026  
 > [ParlDok](https://www.buergerschaft-hh.de/parldok/dokument/106497) · [PDF](https://www.buergerschaft-hh.de/parldok/dokument/106497/23_06541_fuenf_monate_nach_dem_verbundeinsatz_am_ueberseering_was_ist_aus_den_verdachtsfaellen_geworden_und_wie_geht_es_mit_der_unterkunft_2027_weiter)
 >
-> **Hinweis:** Die Antwort des Senats lag beim Abruf am 15.12.2026 nicht vor.
+> **Hinweis:** Die Antwort des Senats lag beim Abruf am 22.12.2026 nicht vor.
 
 ## Einleitung für die Fragen
 

@@ -19,7 +19,7 @@ zitierte_drucksachen: []
 format_erkannt: true
 quelle: "https://www.buergerschaft-hh.de/parldok/dokument/106500"
 pdf: "https://www.buergerschaft-hh.de/parldok/dokument/106500/23_06544_neues_stadion_im_volkspark_wie_steht_es_um_zusage_finanzierung_und_zeitplan_der_stadt"
-abgerufen: "2026-12-15"
+abgerufen: "2026-12-22"
 generator: "ska_archiv 1.0"
 ---
 
@@ -28,7 +28,7 @@ generator: "ska_archiv 1.0"
 > Schriftliche Kleine Anfrage der Abgeordneten Ralf Niedmers und Dennis Thering (CDU) vom 11.12.26 und Antwort des Senats · Drucksache vom 11.12.2026  
 > [ParlDok](https://www.buergerschaft-hh.de/parldok/dokument/106500) · [PDF](https://www.buergerschaft-hh.de/parldok/dokument/106500/23_06544_neues_stadion_im_volkspark_wie_steht_es_um_zusage_finanzierung_und_zeitplan_der_stadt)
 >
-> **Hinweis:** Die Antwort des Senats lag beim Abruf am 15.12.2026 nicht vor.
+> **Hinweis:** Die Antwort des Senats lag beim Abruf am 22.12.2026 nicht vor.
 
 ## Einleitung für die Fragen
 
