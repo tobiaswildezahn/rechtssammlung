@@ -4,7 +4,7 @@ kurz: SenBeschl Vertretung LdKatAbw 2019
 datum: 2019-01-16
 zeichnung: Andy Grote (Senator), für den Senat
 grundlage: Nr. 5 Abs. 1 KatSO; Staatsrätebesprechung 44/2018 vom 19.11.2018, TOP 6
-quelle: Scan (1 Seite, FHH-Konverter, Stempel „Bruhn, Jens 21.01.2019"), übermittelt per Mail Anita Plato (BIS) an Tobias Wilde-Zahn am 12.10.2026
+quelle: Scan des Senatsbeschlusses (1 Seite)
 erfasst: 2026-11-19 (OCR, gegen Scan geprüft)
 status: in Kraft (keine Aufhebung bekannt)
 ---
