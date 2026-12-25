@@ -19,7 +19,7 @@ zitierte_drucksachen: []
 format_erkannt: true
 quelle: "https://www.buergerschaft-hh.de/parldok/dokument/106522"
 pdf: "https://www.buergerschaft-hh.de/parldok/dokument/106522/23_06562_verkehrsinfarkten_vorbeugen_verkehrsfluss_foerdern_welche_baustellen_im_strassen_und_schienennetz_sind_2027_im_bezirk_harburg_geplant"
-abgerufen: "2026-12-18"
+abgerufen: "2026-12-25"
 generator: "ska_archiv 1.0"
 ---
 
@@ -28,7 +28,7 @@ generator: "ska_archiv 1.0"
 > Schriftliche Kleine Anfrage des Abgeordneten André Trepoll (CDU) vom 15.12.26 und Antwort des Senats · Drucksache vom 15.12.2026  
 > [ParlDok](https://www.buergerschaft-hh.de/parldok/dokument/106522) · [PDF](https://www.buergerschaft-hh.de/parldok/dokument/106522/23_06562_verkehrsinfarkten_vorbeugen_verkehrsfluss_foerdern_welche_baustellen_im_strassen_und_schienennetz_sind_2027_im_bezirk_harburg_geplant)
 >
-> **Hinweis:** Die Antwort des Senats lag beim Abruf am 18.12.2026 nicht vor.
+> **Hinweis:** Die Antwort des Senats lag beim Abruf am 25.12.2026 nicht vor.
 
 ## Einleitung für die Fragen
 

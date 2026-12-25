@@ -19,7 +19,7 @@ zitierte_drucksachen: ["23/1612", "23/4608"]
 format_erkannt: true
 quelle: "https://www.buergerschaft-hh.de/parldok/dokument/106536"
 pdf: "https://www.buergerschaft-hh.de/parldok/dokument/106536/23_06577_naechste_kostenexplosion_bei_einem_staedtischen_grossprojekt_energiepark_hafen_dradenau_kostensteigerungen_projektsteuerung_aufsichtspflichten_und_aus"
-abgerufen: "2026-12-18"
+abgerufen: "2026-12-25"
 generator: "ska_archiv 1.0"
 ---
 
@@ -28,7 +28,7 @@ generator: "ska_archiv 1.0"
 > Schriftliche Kleine Anfrage der Abgeordneten Sandro Kappe und Markus Kranig (CDU) vom 16.12.26 und Antwort des Senats · Drucksache vom 16.12.2026  
 > [ParlDok](https://www.buergerschaft-hh.de/parldok/dokument/106536) · [PDF](https://www.buergerschaft-hh.de/parldok/dokument/106536/23_06577_naechste_kostenexplosion_bei_einem_staedtischen_grossprojekt_energiepark_hafen_dradenau_kostensteigerungen_projektsteuerung_aufsichtspflichten_und_aus)
 >
-> **Hinweis:** Die Antwort des Senats lag beim Abruf am 18.12.2026 nicht vor.
+> **Hinweis:** Die Antwort des Senats lag beim Abruf am 25.12.2026 nicht vor.
 
 ## Einleitung für die Fragen
 

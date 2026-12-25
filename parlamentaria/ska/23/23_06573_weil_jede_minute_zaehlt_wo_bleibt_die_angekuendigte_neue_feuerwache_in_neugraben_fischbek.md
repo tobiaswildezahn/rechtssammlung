@@ -19,7 +19,7 @@ zitierte_drucksachen: ["23/5665", "22/3736", "22/17795"]
 format_erkannt: true
 quelle: "https://www.buergerschaft-hh.de/parldok/dokument/106532"
 pdf: "https://www.buergerschaft-hh.de/parldok/dokument/106532/23_06573_weil_jede_minute_zaehlt_wo_bleibt_die_angekuendigte_neue_feuerwache_in_neugraben_fischbek"
-abgerufen: "2026-12-18"
+abgerufen: "2026-12-25"
 generator: "ska_archiv 1.0"
 ---
 
@@ -28,7 +28,7 @@ generator: "ska_archiv 1.0"
 > Schriftliche Kleine Anfrage des Abgeordneten André Trepoll (CDU) vom 16.12.26 und Antwort des Senats · Drucksache vom 16.12.2026  
 > [ParlDok](https://www.buergerschaft-hh.de/parldok/dokument/106532) · [PDF](https://www.buergerschaft-hh.de/parldok/dokument/106532/23_06573_weil_jede_minute_zaehlt_wo_bleibt_die_angekuendigte_neue_feuerwache_in_neugraben_fischbek)
 >
-> **Hinweis:** Die Antwort des Senats lag beim Abruf am 18.12.2026 nicht vor.
+> **Hinweis:** Die Antwort des Senats lag beim Abruf am 25.12.2026 nicht vor.
 
 ## Einleitung für die Fragen
 

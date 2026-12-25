@@ -19,7 +19,7 @@ zitierte_drucksachen: ["23/5725"]
 format_erkannt: true
 quelle: "https://www.buergerschaft-hh.de/parldok/dokument/106520"
 pdf: "https://www.buergerschaft-hh.de/parldok/dokument/106520/23_06560_verzoegerungen_bei_kostenuebernahmen_und_abrechnungen_in_der_schuldnerberatung_auf_welcher_grundlage_entscheidet_der_senat"
-abgerufen: "2026-12-18"
+abgerufen: "2026-12-25"
 generator: "ska_archiv 1.0"
 ---
 
@@ -28,7 +28,7 @@ generator: "ska_archiv 1.0"
 > Schriftliche Kleine Anfrage des Abgeordneten Andreas Grutzeck (CDU) vom 15.12.26 und Antwort des Senats · Drucksache vom 15.12.2026  
 > [ParlDok](https://www.buergerschaft-hh.de/parldok/dokument/106520) · [PDF](https://www.buergerschaft-hh.de/parldok/dokument/106520/23_06560_verzoegerungen_bei_kostenuebernahmen_und_abrechnungen_in_der_schuldnerberatung_auf_welcher_grundlage_entscheidet_der_senat)
 >
-> **Hinweis:** Die Antwort des Senats lag beim Abruf am 18.12.2026 nicht vor.
+> **Hinweis:** Die Antwort des Senats lag beim Abruf am 25.12.2026 nicht vor.
 
 ## Einleitung für die Fragen
 

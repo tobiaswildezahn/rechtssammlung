@@ -19,7 +19,7 @@ zitierte_drucksachen: []
 format_erkannt: true
 quelle: "https://www.buergerschaft-hh.de/parldok/dokument/106542"
 pdf: "https://www.buergerschaft-hh.de/parldok/dokument/106542/23_06584_aktuelle_lage_der_kurzzeitpflege_in_hamburg_im_kontext_der_pflegereform_2027"
-abgerufen: "2026-12-18"
+abgerufen: "2026-12-25"
 generator: "ska_archiv 1.0"
 ---
 
@@ -28,7 +28,7 @@ generator: "ska_archiv 1.0"
 > Schriftliche Kleine Anfrage der Abgeordneten Antje Hebel (AfD) vom 16.12.26 und Antwort des Senats · Drucksache vom 16.12.2026  
 > [ParlDok](https://www.buergerschaft-hh.de/parldok/dokument/106542) · [PDF](https://www.buergerschaft-hh.de/parldok/dokument/106542/23_06584_aktuelle_lage_der_kurzzeitpflege_in_hamburg_im_kontext_der_pflegereform_2027)
 >
-> **Hinweis:** Die Antwort des Senats lag beim Abruf am 18.12.2026 nicht vor.
+> **Hinweis:** Die Antwort des Senats lag beim Abruf am 25.12.2026 nicht vor.
 
 ## Einleitung für die Fragen
 

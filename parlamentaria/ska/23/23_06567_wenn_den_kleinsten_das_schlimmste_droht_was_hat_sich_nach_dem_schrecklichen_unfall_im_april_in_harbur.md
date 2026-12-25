@@ -19,7 +19,7 @@ zitierte_drucksachen: ["21/10497", "21/15572"]
 format_erkannt: true
 quelle: "https://www.buergerschaft-hh.de/parldok/dokument/106526"
 pdf: "https://www.buergerschaft-hh.de/parldok/dokument/106526/23_06567_wenn_den_kleinsten_das_schlimmste_droht_was_hat_sich_nach_dem_schrecklichen_unfall_im_april_in_harburg_bei_der_schulwegsicherung_getan"
-abgerufen: "2026-12-18"
+abgerufen: "2026-12-25"
 generator: "ska_archiv 1.0"
 ---
 
@@ -28,7 +28,7 @@ generator: "ska_archiv 1.0"
 > Schriftliche Kleine Anfrage der Abgeordneten Birgit Stöver (CDU) vom 15.12.26 und Antwort des Senats · Drucksache vom 15.12.2026  
 > [ParlDok](https://www.buergerschaft-hh.de/parldok/dokument/106526) · [PDF](https://www.buergerschaft-hh.de/parldok/dokument/106526/23_06567_wenn_den_kleinsten_das_schlimmste_droht_was_hat_sich_nach_dem_schrecklichen_unfall_im_april_in_harburg_bei_der_schulwegsicherung_getan)
 >
-> **Hinweis:** Die Antwort des Senats lag beim Abruf am 18.12.2026 nicht vor.
+> **Hinweis:** Die Antwort des Senats lag beim Abruf am 25.12.2026 nicht vor.
 
 ## Einleitung für die Fragen
 

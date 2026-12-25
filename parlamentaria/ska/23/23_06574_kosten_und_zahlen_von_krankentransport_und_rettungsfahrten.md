@@ -19,7 +19,7 @@ zitierte_drucksachen: []
 format_erkannt: true
 quelle: "https://www.buergerschaft-hh.de/parldok/dokument/106533"
 pdf: "https://www.buergerschaft-hh.de/parldok/dokument/106533/23_06574_kosten_und_zahlen_von_krankentransport_und_rettungsfahrten"
-abgerufen: "2026-12-18"
+abgerufen: "2026-12-25"
 generator: "ska_archiv 1.0"
 ---
 
@@ -28,7 +28,7 @@ generator: "ska_archiv 1.0"
 > Schriftliche Kleine Anfrage und Antwort des Senats · Drucksache vom 16.12.2026  
 > [ParlDok](https://www.buergerschaft-hh.de/parldok/dokument/106533) · [PDF](https://www.buergerschaft-hh.de/parldok/dokument/106533/23_06574_kosten_und_zahlen_von_krankentransport_und_rettungsfahrten)
 >
-> **Hinweis:** Die Antwort des Senats lag beim Abruf am 18.12.2026 nicht vor.
+> **Hinweis:** Die Antwort des Senats lag beim Abruf am 25.12.2026 nicht vor.
 
 ## Einleitung für die Fragen
 

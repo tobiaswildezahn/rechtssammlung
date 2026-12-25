@@ -19,7 +19,7 @@ zitierte_drucksachen: []
 format_erkannt: true
 quelle: "https://www.buergerschaft-hh.de/parldok/dokument/106523"
 pdf: "https://www.buergerschaft-hh.de/parldok/dokument/106523/23_06564_schulgesundheitsfachkraefte_in_hamburg_personalstand_qualifizierung_und_ausbauplaene"
-abgerufen: "2026-12-18"
+abgerufen: "2026-12-25"
 generator: "ska_archiv 1.0"
 ---
 
@@ -28,7 +28,7 @@ generator: "ska_archiv 1.0"
 > Schriftliche Kleine Anfrage der Abgeordneten Antje Hebel (AfD) vom 15.12.26 und Antwort des Senats · Drucksache vom 15.12.2026  
 > [ParlDok](https://www.buergerschaft-hh.de/parldok/dokument/106523) · [PDF](https://www.buergerschaft-hh.de/parldok/dokument/106523/23_06564_schulgesundheitsfachkraefte_in_hamburg_personalstand_qualifizierung_und_ausbauplaene)
 >
-> **Hinweis:** Die Antwort des Senats lag beim Abruf am 18.12.2026 nicht vor.
+> **Hinweis:** Die Antwort des Senats lag beim Abruf am 25.12.2026 nicht vor.
 
 ## Einleitung für die Fragen
 

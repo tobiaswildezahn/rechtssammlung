@@ -19,7 +19,7 @@ zitierte_drucksachen: ["23/1800"]
 format_erkannt: true
 quelle: "https://www.buergerschaft-hh.de/parldok/dokument/106525"
 pdf: "https://www.buergerschaft-hh.de/parldok/dokument/106525/23_06566_die_steuererklaerung_macht_jetzt_das_amt_wann_geht_hamburg_den_naechsten_schritt_oder_braucht_es_wieder_nachhilfe_von_der_cdu"
-abgerufen: "2026-12-18"
+abgerufen: "2026-12-25"
 generator: "ska_archiv 1.0"
 ---
 
@@ -28,7 +28,7 @@ generator: "ska_archiv 1.0"
 > Schriftliche Kleine Anfrage des Abgeordneten Sascha Greshake (CDU) vom 15.12.26 und Antwort des Senats · Drucksache vom 15.12.2026  
 > [ParlDok](https://www.buergerschaft-hh.de/parldok/dokument/106525) · [PDF](https://www.buergerschaft-hh.de/parldok/dokument/106525/23_06566_die_steuererklaerung_macht_jetzt_das_amt_wann_geht_hamburg_den_naechsten_schritt_oder_braucht_es_wieder_nachhilfe_von_der_cdu)
 >
-> **Hinweis:** Die Antwort des Senats lag beim Abruf am 18.12.2026 nicht vor.
+> **Hinweis:** Die Antwort des Senats lag beim Abruf am 25.12.2026 nicht vor.
 
 ## Einleitung für die Fragen
 
