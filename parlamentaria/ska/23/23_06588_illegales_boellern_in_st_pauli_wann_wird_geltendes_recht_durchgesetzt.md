@@ -19,7 +19,7 @@ zitierte_drucksachen: ["23/2545", "22/17429"]
 format_erkannt: true
 quelle: "https://www.buergerschaft-hh.de/parldok/dokument/106551"
 pdf: "https://www.buergerschaft-hh.de/parldok/dokument/106551/23_06588_illegales_boellern_in_st_pauli_wann_wird_geltendes_recht_durchgesetzt"
-abgerufen: "2026-12-22"
+abgerufen: "2026-12-29"
 generator: "ska_archiv 1.0"
 ---
 
@@ -28,7 +28,7 @@ generator: "ska_archiv 1.0"
 > Schriftliche Kleine Anfrage der Abgeordneten Stefanie Blaschka und Dennis Gladiator (CDU) vom 17.12.26 und Antwort des Senats · Drucksache vom 17.12.2026  
 > [ParlDok](https://www.buergerschaft-hh.de/parldok/dokument/106551) · [PDF](https://www.buergerschaft-hh.de/parldok/dokument/106551/23_06588_illegales_boellern_in_st_pauli_wann_wird_geltendes_recht_durchgesetzt)
 >
-> **Hinweis:** Die Antwort des Senats lag beim Abruf am 22.12.2026 nicht vor.
+> **Hinweis:** Die Antwort des Senats lag beim Abruf am 29.12.2026 nicht vor.
 
 ## Einleitung für die Fragen
 

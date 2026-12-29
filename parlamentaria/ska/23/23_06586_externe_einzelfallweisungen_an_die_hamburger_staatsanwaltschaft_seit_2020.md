@@ -19,7 +19,7 @@ zitierte_drucksachen: ["21/18698"]
 format_erkannt: true
 quelle: "https://www.buergerschaft-hh.de/parldok/dokument/106549"
 pdf: "https://www.buergerschaft-hh.de/parldok/dokument/106549/23_06586_externe_einzelfallweisungen_an_die_hamburger_staatsanwaltschaft_seit_2020"
-abgerufen: "2026-12-22"
+abgerufen: "2026-12-29"
 generator: "ska_archiv 1.0"
 ---
 
@@ -28,7 +28,7 @@ generator: "ska_archiv 1.0"
 > Schriftliche Kleine Anfrage des Abgeordneten Dirk Nockemann (AfD) vom 16.12.26 und Antwort des Senats · Drucksache vom 16.12.2026  
 > [ParlDok](https://www.buergerschaft-hh.de/parldok/dokument/106549) · [PDF](https://www.buergerschaft-hh.de/parldok/dokument/106549/23_06586_externe_einzelfallweisungen_an_die_hamburger_staatsanwaltschaft_seit_2020)
 >
-> **Hinweis:** Die Antwort des Senats lag beim Abruf am 22.12.2026 nicht vor.
+> **Hinweis:** Die Antwort des Senats lag beim Abruf am 29.12.2026 nicht vor.
 
 ## Einleitung für die Fragen
 

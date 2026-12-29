@@ -19,7 +19,7 @@ zitierte_drucksachen: []
 format_erkannt: true
 quelle: "https://www.buergerschaft-hh.de/parldok/dokument/106550"
 pdf: "https://www.buergerschaft-hh.de/parldok/dokument/106550/23_06587_polizeikessel_in_der_weidenallee_nach_der_demonstration_gen_z_regelt_am_12_dezember_2026"
-abgerufen: "2026-12-22"
+abgerufen: "2026-12-29"
 generator: "ska_archiv 1.0"
 ---
 
@@ -28,7 +28,7 @@ generator: "ska_archiv 1.0"
 > Schriftliche Kleine Anfrage der Abgeordneten Deniz Çelik und Marco Hosemann (Die Linke) vom 17.12.26 und Antwort des Senats · Drucksache vom 17.12.2026  
 > [ParlDok](https://www.buergerschaft-hh.de/parldok/dokument/106550) · [PDF](https://www.buergerschaft-hh.de/parldok/dokument/106550/23_06587_polizeikessel_in_der_weidenallee_nach_der_demonstration_gen_z_regelt_am_12_dezember_2026)
 >
-> **Hinweis:** Die Antwort des Senats lag beim Abruf am 22.12.2026 nicht vor.
+> **Hinweis:** Die Antwort des Senats lag beim Abruf am 29.12.2026 nicht vor.
 
 ## Einleitung für die Fragen
 
