@@ -19,7 +19,7 @@ zitierte_drucksachen: []
 format_erkannt: true
 quelle: "https://www.buergerschaft-hh.de/parldok/dokument/106559"
 pdf: "https://www.buergerschaft-hh.de/parldok/dokument/106559/23_06590_staatliche_garantien_fuer_die_uebernahme_der_israelischen_reederei_zim_durch_hapag_lloyd_in_welcher_hoehe_uebernimmt_die_stadt_risiken"
-abgerufen: "2026-12-25"
+abgerufen: "2027-01-01"
 generator: "ska_archiv 1.0"
 ---
 
@@ -28,7 +28,7 @@ generator: "ska_archiv 1.0"
 > Schriftliche Kleine Anfrage der Abgeordneten Kay Jäger und David Stoop (Die Linke) vom 22.12.26 und Antwort des Senats · Drucksache vom 22.12.2026  
 > [ParlDok](https://www.buergerschaft-hh.de/parldok/dokument/106559) · [PDF](https://www.buergerschaft-hh.de/parldok/dokument/106559/23_06590_staatliche_garantien_fuer_die_uebernahme_der_israelischen_reederei_zim_durch_hapag_lloyd_in_welcher_hoehe_uebernimmt_die_stadt_risiken)
 >
-> **Hinweis:** Die Antwort des Senats lag beim Abruf am 25.12.2026 nicht vor.
+> **Hinweis:** Die Antwort des Senats lag beim Abruf am 01.01.2027 nicht vor.
 
 ## Einleitung für die Fragen
 

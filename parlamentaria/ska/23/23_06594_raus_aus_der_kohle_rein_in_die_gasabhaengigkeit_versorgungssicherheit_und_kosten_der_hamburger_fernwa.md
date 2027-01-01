@@ -19,7 +19,7 @@ zitierte_drucksachen: []
 format_erkannt: true
 quelle: "https://www.buergerschaft-hh.de/parldok/dokument/106560"
 pdf: "https://www.buergerschaft-hh.de/parldok/dokument/106560/23_06594_raus_aus_der_kohle_rein_in_die_gasabhaengigkeit_versorgungssicherheit_und_kosten_der_hamburger_fernwaerme_nach_dem_kohleausstieg"
-abgerufen: "2026-12-25"
+abgerufen: "2027-01-01"
 generator: "ska_archiv 1.0"
 ---
 
@@ -28,7 +28,7 @@ generator: "ska_archiv 1.0"
 > Schriftliche Kleine Anfrage der Abgeordneten Peggy Heitmann (AfD) vom 22.12.26 und Antwort des Senats · Drucksache vom 22.12.2026  
 > [ParlDok](https://www.buergerschaft-hh.de/parldok/dokument/106560) · [PDF](https://www.buergerschaft-hh.de/parldok/dokument/106560/23_06594_raus_aus_der_kohle_rein_in_die_gasabhaengigkeit_versorgungssicherheit_und_kosten_der_hamburger_fernwaerme_nach_dem_kohleausstieg)
 >
-> **Hinweis:** Die Antwort des Senats lag beim Abruf am 25.12.2026 nicht vor.
+> **Hinweis:** Die Antwort des Senats lag beim Abruf am 01.01.2027 nicht vor.
 
 ## Einleitung für die Fragen
 
